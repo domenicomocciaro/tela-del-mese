@@ -1,0 +1,85 @@
+# =====================================================================
+# RACCOLTA AUTOMATICA — 6 volte al giorno ascolta Bluesky per 20 minuti,
+# legge le emozioni dei post italiani e salva SOLO NUMERI in dati/AAAA-MM/.
+# Gira gratis su GitHub (repository pubblico). Si può lanciare anche a mano:
+# GitHub → Actions → «Raccolta emozioni» → Run workflow.
+# =====================================================================
+name: Raccolta emozioni
+
+on:
+  schedule:
+    # orari in UTC (in Italia +1 d'inverno, +2 d'estate): circa 8, 11, 14, 17, 20 e 23.
+    # Minuti «strani» per evitare l'ora piena, quando GitHub è più affollato.
+    - cron: '17 7 * * *'
+    - cron: '17 10 * * *'
+    - cron: '17 13 * * *'
+    - cron: '17 16 * * *'
+    - cron: '17 19 * * *'
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+    inputs:
+      minuti:
+        description: 'Minuti di ascolto (1–60)'
+        required: false
+        default: '20'
+
+# di base nessun permesso: solo il job che salva i dati può scrivere
+permissions:
+  contents: read
+
+# mai due raccolte insieme: si scriverebbero addosso
+concurrency:
+  group: raccolta-emozioni
+  cancel-in-progress: false
+
+jobs:
+  raccogli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: write          # serve solo per salvare i file in dati/
+    steps:
+      # azioni ufficiali bloccate a una versione precisa (sicurezza: nessuno può cambiarle sotto di noi)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: raccoglitore/package-lock.json
+
+      # il modello delle emozioni (~300 MB) si scarica una volta e poi resta in cache
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9      # v6.1.0
+        with:
+          path: modelli
+          key: modelli-${{ hashFiles('raccoglitore/emozioni.mjs') }}
+
+      - name: Installa il raccoglitore
+        working-directory: raccoglitore
+        # --ignore-scripts: nessuno script di installazione delle dipendenze viene eseguito
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Ascolta Bluesky e conta le emozioni
+        working-directory: raccoglitore
+        env:
+          # il valore scritto a mano passa da una variabile e si accetta solo se è un numero
+          MINUTI: ${{ github.event.inputs.minuti || '20' }}
+        run: |
+          if ! [[ "$MINUTI" =~ ^[0-9]+$ ]] || [ "$MINUTI" -lt 1 ] || [ "$MINUTI" -gt 60 ]; then
+            echo "Minuti non validi: $MINUTI"; exit 1
+          fi
+          node raccogli.mjs --minuti "$MINUTI"
+
+      - name: Salva i dati nel repository
+        run: |
+          git config user.name "tela-raccoglitore[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/
+          if git diff --cached --quiet; then echo "Nessun dato nuovo"; exit 0; fi
+          git commit -m "Dati: raccolta del $(TZ=Europe/Rome date '+%Y-%m-%d %H:%M')"
+          # se nel frattempo il repository è cambiato, ci si riallinea e si riprova
+          for tentativo in 1 2 3; do
+            git pull --rebase --quiet && git push --quiet && exit 0
+            sleep $((tentativo * 10))
+          done
+          exit 1
