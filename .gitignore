@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# dipendenze (si reinstallano con npm install / pip install)
+node_modules/
+.venv/
+__pycache__/
+
+# file pesanti che si possono rigenerare:
+# texture CC0 di Poly Haven (si riscaricano), passaggi intermedi del render,
+# copie di sicurezza di Blender, immagini dei test automatici
+blender/textures/
+blender/render/
+*.blend1
+screenshots/*.png
+
+# modelli AI scaricati (si riscaricano da soli)
+modelli/
+
+# MAI nel repository: segreti e testi dei post
+.env
+*.key
+raccoglitore/grezzi/

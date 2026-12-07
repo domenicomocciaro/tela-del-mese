@@ -1,0 +1,472 @@
+/* ---------------------------------------------------------------
+   Hero "Tela d'artista" — stile
+   --------------------------------------------------------------- */
+:root {
+  --inchiostro: #1d1a17;        /* testo: nero caldo, come carboncino */
+  --inchiostro-tenue: #5b554e;
+  --carta: #ece8e1;
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------------------------------------------------------------
+   MODALITÀ ARTISTA — menu in alto e pannello colore.
+   Colori e misure del design Figma: ritoccali qui.
+   --------------------------------------------------------------- */
+:root {
+  --ui-font: "Space Mono", ui-monospace, Menlo, monospace;
+  --ui-testo: #000000;
+
+  /* posizione e spaziature */
+  --menu-sinistra: 72px;
+  --menu-alto: 40px;
+  --spazio-vicino: 16px;            /* tra elementi correlati */
+  --spazio-gruppo: 32px;            /* tra gruppi diversi */
+  --spazio-menu-pannello: 48px;     /* dalla riga dei pulsanti al pannello */
+  --gap-pulsanti: 8px;
+
+  /* titolo "Artist Mode" */
+  --titolo-dimensione: 24px;
+  --titolo-icona: 18px;
+
+  /* pulsanti */
+  --btn-altezza: 40px;
+  --btn-icona: 14px;
+  --btn-tratto: 1.33px;             /* spessore delle linee delle icone */
+  --btn-testo: 14px;
+  --btn-bordo: #C2C2C2;
+  --btn-ombra: 0 0 10px rgba(0, 0, 0, .10);
+  --btn-da: #FAFAFA;                /* stato normale: gradiente 135° */
+  --btn-da-fino: 60%;
+  --btn-a: rgba(148, 148, 148, 0);
+  --elimina-icona: #FF2525;
+
+  /* stati (bianco sopra: contrasto AA, non schiarire) */
+  --blu-hover-da: #2F6BF0;   --blu-hover-a: #1A4FD1;
+  --blu-premuto-da: #1A4FD1; --blu-premuto-a: #0B36A8;
+  --rosso-hover-da: #E53935;   --rosso-hover-a: #B71C1C;
+  --rosso-premuto-da: #B71C1C; --rosso-premuto-a: #8E1212;
+  --focus: #1A4FD1;
+  --durata-stato: 150ms;
+
+  /* pannello colore */
+  --pannello-larghezza: 408px;
+  --pannello-padding: 32px;
+  /* raggio = raggio della X (40/2) + padding → la X è concentrica all'angolo.
+     È calcolato: cambiando padding o pulsante resta concentrico da solo. */
+  --pannello-raggio: calc(var(--btn-altezza) / 2 + var(--pannello-padding));   /* = 52px */
+  --pannello-sfondo: rgba(242, 242, 242, .72);
+  --pannello-sfocatura: 20px;
+  --pannello-bordo: #D9D9D9;
+  --pannello-ombra: 0 0 10px rgba(0, 0, 0, .10);
+
+  --sv-altezza: 192px;
+  --sv-raggio: 10px;
+  --sv-cursore: 16px;
+  --tinta-binario: 8px;
+  --tinta-cursore-larghezza: 8px;
+  --tinta-cursore-altezza: 24px;
+  --anteprima-colore: 56px;
+  --campo-altezza: 32px;
+  --campo-raggio: 8px;
+  --campo-sfondo: #D9D9D9;
+  --campo-larghezza: 56px;          /* Size e Opacity */
+  --hex-larghezza: 120px;
+  --regola-etichetta: 96px;         /* il campo parte a 96px dal bordo del contenuto */
+  --regola-etichetta-dimensione: 16px;
+  --regola-unita-dimensione: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--carta); color: var(--inchiostro); }
+body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+
+.hero {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 480px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Immagine della tela: object-fit "cover" tramite background-size: cover.
+   Lo shader usa la stessa identica regola, così pittura e tela restano allineate. */
+.hero__tela {
+  position: absolute; inset: 0;
+  background: var(--carta) center / cover no-repeat;
+  background-image: url("assets/tela-desktop-1920.jpg");   /* browser senza image-set */
+  background-image: image-set(url("assets/tela-desktop-1920.webp") type("image/webp"), url("assets/tela-desktop-1920.jpg") type("image/jpeg"));
+}
+/* stessa soglia di app.js: larghezza × densità > 2100 px reali */
+@media (min-width: 2100px), (min-width: 1050px) and (min-resolution: 2dppx) {
+  .hero__tela { background-image: url("assets/tela-desktop.jpg"); background-image: image-set(url("assets/tela-desktop.webp") type("image/webp"), url("assets/tela-desktop.jpg") type("image/jpeg")); }
+}
+@media (max-width: 767px) {
+  .hero__tela { background-image: url("assets/tela-mobile.jpg"); background-image: image-set(url("assets/tela-mobile.webp") type("image/webp"), url("assets/tela-mobile.jpg") type("image/jpeg")); }
+}
+
+.hero__pittura {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  display: block;
+  touch-action: none;          /* niente scroll accidentale mentre si dipinge */
+  cursor: crosshair;
+  opacity: 0;                  /* visibile solo quando il motore è pronto */
+}
+.hero__pittura.is-pronta, .hero__pittura.is-2d { opacity: 1; }
+/* il canvas 2D di riserva sta sopra quello WebGL e lascia passare il puntatore */
+.hero__pittura.is-2d { pointer-events: none; }
+
+/* avviso quando la pagina è aperta col doppio clic su index.html (file://) */
+.hero__avviso {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+  max-width: 90vw; padding: .7em 1.2em; border-radius: 999px;
+  font-size: .72rem; letter-spacing: .04em; color: var(--inchiostro);
+  background: rgba(241, 238, 232, .92); border: 1px solid rgba(29, 26, 23, .15);
+  text-align: center;
+}
+.hero__pittura.is-2d { mix-blend-mode: multiply; }  /* fallback senza WebGL */
+
+/* Grana fotografica: rumore SVG molto leggero che "vibra" */
+.hero__grana {
+  position: absolute; inset: -50%;
+  pointer-events: none;
+  opacity: .07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grana .5s steps(5) infinite;
+}
+@keyframes grana {
+  0%   { transform: translate(0, 0); }
+  20%  { transform: translate(-7%, 4%); }
+  40%  { transform: translate(5%, -6%); }
+  60%  { transform: translate(-3%, -8%); }
+  80%  { transform: translate(8%, 3%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* Contenuto: il testo lascia passare il puntatore alla tela */
+.hero__contenuto {
+  position: absolute;
+  left: clamp(24px, 7vw, 120px);
+  bottom: clamp(40px, 12vh, 140px);
+  max-width: min(640px, 86vw);
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.hero__occhiello {
+  font-size: .72rem; letter-spacing: .28em; text-transform: uppercase;
+  color: var(--inchiostro-tenue);
+  margin-bottom: 1.4rem;
+}
+.hero__titolo {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(3rem, 8.2vw, 7.4rem);
+  line-height: .92;
+  letter-spacing: -.015em;
+  mix-blend-mode: multiply;        /* l'inchiostro "sta" sulla tela */
+}
+.hero__titolo em { font-style: italic; }
+.hero__sottotitolo {
+  font-weight: 300;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  color: var(--inchiostro-tenue);
+  margin: 1.4rem 0 2.2rem;
+}
+.pulsante {
+  pointer-events: auto;
+  display: inline-block;
+  font-size: .82rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--carta);
+  background: var(--inchiostro);
+  padding: 1.05em 2em;
+  text-decoration: none;
+  border-radius: 1px;
+  transition: background .3s, transform .3s;
+}
+.pulsante:hover { background: #8f1016; }
+.pulsante:focus-visible { outline: 2px solid #8f1016; outline-offset: 3px; }
+
+.hero__suggerimento {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex; align-items: center; gap: .7em;
+  font-size: .78rem; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--inchiostro-tenue);
+  pointer-events: none;
+  transition: opacity .8s ease;
+}
+.hero__suggerimento.is-nascosto { opacity: 0; }
+.hero__punto {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: #b3121b;
+  animation: pulsa 1.8s ease-in-out infinite;
+}
+@keyframes pulsa { 50% { transform: scale(1.7); opacity: .45; } }
+
+.hero__suggerimento small {
+  display: block; position: absolute; top: 2.4em; left: 50%; transform: translateX(-50%);
+  white-space: nowrap; font-size: .62rem; letter-spacing: .16em; opacity: .7;
+}
+
+@media (max-width: 767px) {
+  .hero__contenuto { bottom: 9svh; }
+  .hero__suggerimento { top: 34%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__grana, .hero__punto { animation: none; }
+  .hero__suggerimento, .pulsante, .pulsante-ui { transition: none; }
+}
+
+/* ---------------- Modalità artista: solo la tela e gli strumenti ---------------- */
+.modo-artista .hero__contenuto { display: none; }
+
+/* ---------------- Modalità visitatore: si guarda, non si dipinge ---------------- */
+.modo-visitatore .solo-artista { display: none !important; }
+.modo-visitatore .hero__pittura { pointer-events: none; touch-action: auto; cursor: default; }
+
+/* =================================================================
+   MODALITÀ ARTISTA: menu in alto + pannello colore (design Figma)
+   ================================================================= */
+
+/* colonna in alto a sinistra: titolo → pulsanti → pannello.
+   Lascia passare il puntatore alla tela: solo pulsanti e pannello lo ricevono. */
+.artista {
+  position: absolute; z-index: 6;
+  left: var(--menu-sinistra);
+  top: var(--menu-alto);
+  display: flex; flex-direction: column; align-items: flex-start;
+  max-height: calc(100% - var(--menu-alto) - 16px);   /* su schermi bassi il pannello scorre */
+  pointer-events: none;
+  font-family: var(--ui-font); font-weight: 400; color: var(--ui-testo);
+}
+.artista__pulsanti, .tavolozza { pointer-events: auto; }
+
+/* Testo "rifilato": l'altezza del box è quella delle maiuscole, così le distanze
+   si misurano dalle lettere e non dallo spazio vuoto della riga.
+   Senza supporto a text-box resta line-height: 1. */
+.testo-rifilato { line-height: 1; text-box: trim-both cap alphabetic; }
+
+/* icone: linee del colore del testo, spessore fisso in px qualunque sia la dimensione */
+.icona {
+  width: var(--btn-icona); height: var(--btn-icona); flex: none;
+  fill: none; stroke: currentColor; stroke-width: var(--btn-tratto);
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.icona path, .icona circle { vector-effect: non-scaling-stroke; }
+
+/* --- titolo "Artist Mode" --- */
+.artista__titolo {
+  display: flex; align-items: center; gap: 8px;
+  font-size: var(--titolo-dimensione);
+  user-select: none; -webkit-user-select: none;
+}
+/* margini negativi: l'icona (più alta delle lettere) non allunga la riga,
+   così i 16px sotto si contano dalla parola; resta centrata sul testo */
+.icona--titolo { width: var(--titolo-icona); height: var(--titolo-icona); stroke-width: 1.5px; margin-block: -8px; }
+
+/* --- riga dei pulsanti --- */
+.artista__pulsanti {
+  display: flex; align-items: center; gap: var(--gap-pulsanti);
+  margin-top: var(--spazio-vicino);
+}
+
+/* Pulsante base. Il gradiente usa proprietà registrate (@property) così il passaggio
+   normale → hover → premuto si anima in 150ms anche se è un gradiente. */
+@property --g-da   { syntax: '<color>';      inherits: false; initial-value: transparent; }
+@property --g-a    { syntax: '<color>';      inherits: false; initial-value: transparent; }
+@property --g-fino { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+.pulsante-ui {
+  --g-da: var(--btn-da); --g-fino: var(--btn-da-fino); --g-a: var(--btn-a);
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  height: var(--btn-altezza);
+  padding: 0;
+  font: 400 var(--btn-testo)/1 var(--ui-font);
+  color: var(--ui-testo);
+  background: linear-gradient(135deg, var(--g-da) var(--g-fino), var(--g-a) 100%);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: --g-da var(--durata-stato) ease-out, --g-a var(--durata-stato) ease-out,
+              --g-fino var(--durata-stato) ease-out, color var(--durata-stato) ease-out;
+}
+/* pulsanti singoli (color, salva, chiudi): bordo e ombra propri */
+.pulsante-ui--testo, .pulsante-ui--solo {
+  border: .5px solid var(--btn-bordo);
+  box-shadow: var(--btn-ombra);
+}
+.pulsante-ui--testo { gap: 8px; padding: 0 16px; }
+.pulsante-ui--cerchio { width: var(--btn-altezza); border-radius: 50%; }
+
+/* gruppo "pill": sfondo, bordo e ombra sono del gruppo; i pulsanti dentro sono trasparenti */
+.pill {
+  position: relative; display: flex; gap: 0; padding: 0;
+  height: var(--btn-altezza);
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--btn-da) var(--btn-da-fino), var(--btn-a) 100%);
+  box-shadow: var(--btn-ombra);
+}
+.pill .pulsante-ui { --g-da: transparent; --g-a: transparent; --g-fino: 0%; }
+/* il bordo del gruppo sta sopra ai cerchi: l'hover arriva a filo del bordo */
+.pill::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  border: .5px solid var(--btn-bordo); pointer-events: none;
+}
+.pulsante-ui--elimina { color: var(--elimina-icona); }
+
+/* stati: hover → blu; premuto (e «color» con pannello aperto) → blu scuro */
+.pulsante-ui:hover:not(:disabled) {
+  --g-da: var(--blu-hover-da); --g-fino: 0%; --g-a: var(--blu-hover-a); color: #FFFFFF;
+}
+.pulsante-ui:active:not(:disabled),
+.pulsante-ui[aria-expanded="true"]:not(:disabled) {
+  --g-da: var(--blu-premuto-da); --g-fino: 0%; --g-a: var(--blu-premuto-a); color: #FFFFFF;
+}
+/* Elimina è l'unico rosso (azione distruttiva) */
+.pulsante-ui--elimina:hover:not(:disabled) {
+  --g-da: var(--rosso-hover-da); --g-a: var(--rosso-hover-a);
+}
+.pulsante-ui--elimina:active:not(:disabled) {
+  --g-da: var(--rosso-premuto-da); --g-a: var(--rosso-premuto-a);
+}
+.pulsante-ui:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+/* niente da annullare / rifare / eliminare */
+.pulsante-ui:disabled { opacity: .35; cursor: default; }
+
+/* --- pannello scelta colore --- */
+.tavolozza {
+  flex: 0 1 auto; min-height: 0;           /* se lo schermo è basso, scorre */
+  overflow-y: auto; overscroll-behavior: contain;
+  display: flex; flex-direction: column; align-items: stretch;
+  width: var(--pannello-larghezza);
+  max-width: calc(100vw - 2 * var(--menu-sinistra));
+  margin-top: var(--spazio-menu-pannello);
+  padding: var(--pannello-padding);
+  border-radius: var(--pannello-raggio);
+  background: var(--pannello-sfondo);
+  /* bordo 0.5px disegnato come outline interno: non occupa spazio, così il contenuto
+     è largo esattamente 344px e la X sta a 32px dal bordo esterno (concentrica) */
+  outline: .5px solid var(--pannello-bordo); outline-offset: -.5px;
+  box-shadow: var(--pannello-ombra);
+  backdrop-filter: blur(var(--pannello-sfocatura));
+  -webkit-backdrop-filter: blur(var(--pannello-sfocatura));
+}
+/* compare e sparisce all'istante: nessuna animazione */
+.tavolozza:not(.is-aperta) { display: none; }
+
+/* 1. chiudi: in alto a destra, dentro il padding */
+.tavolozza__chiudi { align-self: flex-end; }
+.icona--chiudi { width: 12px; height: 12px; stroke-width: 2px; }
+
+/* 2. saturazione / luminosità */
+.selettore__sv {
+  position: relative; flex: none;
+  margin-top: var(--spazio-gruppo);
+  height: var(--sv-altezza);
+  border-radius: var(--sv-raggio);
+  cursor: crosshair; touch-action: none;
+  /* in basso → nero, a sinistra → bianco, in alto a destra → tinta pura */
+  background:
+    linear-gradient(to top, #000, transparent),
+    linear-gradient(to right, #fff, var(--tinta, red));
+}
+.selettore__cursore {
+  position: absolute;
+  width: var(--sv-cursore); height: var(--sv-cursore);
+  margin: calc(var(--sv-cursore) / -2) 0 0 calc(var(--sv-cursore) / -2);
+  border-radius: 50%;
+  border: 1px solid #FFFFFF;
+  box-shadow: 0 0 2px rgba(0, 0, 0, .55);   /* si vede anche sul bianco */
+  pointer-events: none;
+}
+
+/* 3. tinta: binario 8px, cursore 8×24 */
+.selettore__tinta {
+  position: relative; flex: none;
+  margin-top: var(--spazio-vicino);
+  height: var(--tinta-cursore-altezza);
+  cursor: pointer; touch-action: none;
+}
+.selettore__tinta::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%;
+  height: var(--tinta-binario); margin-top: calc(var(--tinta-binario) / -2);
+  border-radius: 999px;
+  background: linear-gradient(to right, #f00 0%, #ff0 16.66%, #0f0 33.33%, #0ff 50%, #00f 66.66%, #f0f 83.33%, #f00 100%);
+}
+.selettore__cursore--barra {
+  position: absolute; top: 0;
+  width: var(--tinta-cursore-larghezza); height: var(--tinta-cursore-altezza);
+  margin-left: calc(var(--tinta-cursore-larghezza) / -2);
+  border-radius: 999px;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 .5px rgba(0, 0, 0, .3), 0 1px 3px rgba(0, 0, 0, .3);
+  pointer-events: none;
+}
+.selettore__sv:focus-visible, .selettore__tinta:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* 4. anteprima del colore + HEX */
+.selettore__riga {
+  display: flex; align-items: center; gap: var(--spazio-vicino);
+  margin-top: var(--spazio-vicino);
+}
+.selettore__campione {
+  width: var(--anteprima-colore); height: var(--anteprima-colore); flex: none;
+  border-radius: 50%;
+  background: var(--campo-sfondo);
+  box-shadow: inset 0 0 0 .5px rgba(0, 0, 0, .2);   /* bordo sottile: il bianco resta visibile */
+}
+.selettore__hex {
+  display: flex; align-items: center; gap: 2px;
+  width: var(--hex-larghezza); height: var(--campo-altezza);
+  padding: 0 10px;
+  border-radius: var(--campo-raggio);
+  background: var(--campo-sfondo);
+  font: 400 var(--regola-unita-dimensione)/1 var(--ui-font);
+}
+.selettore__hex input {
+  flex: 1; min-width: 0; height: 100%;
+  border: 0; background: transparent; padding: 0;
+  font: inherit; color: var(--ui-testo); text-transform: uppercase;
+}
+.selettore__hex input:focus { outline: none; }
+.selettore__hex:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+.selettore__hex:has(.is-errato) { box-shadow: inset 0 0 0 1px #B71C1C; }
+
+/* 5. titolo "Pencil" */
+.tavolozza__titolo {
+  display: flex; align-items: center; gap: 8px;
+  margin-top: var(--spazio-gruppo);
+  font: 400 var(--titolo-dimensione)/1 var(--ui-font);
+}
+.icona--sezione { width: 16px; height: 16px; stroke-width: 1.5px; margin-block: -8px; }
+
+/* 6–7. Size / Opacity: etichetta (96px), campo 56×32, unità a 8px */
+.tavolozza__regola {
+  display: grid; align-items: center;
+  grid-template-columns: var(--regola-etichetta) var(--campo-larghezza) auto;
+  margin-top: var(--spazio-vicino);
+}
+.tavolozza__regola label { font-size: var(--regola-etichetta-dimensione); line-height: 1; }
+.tavolozza__unita { margin-left: 8px; font-size: var(--regola-unita-dimensione); line-height: 1; }
+.campo {
+  width: var(--campo-larghezza); height: var(--campo-altezza);
+  border: 0; border-radius: var(--campo-raggio);
+  background: var(--campo-sfondo);
+  font: 400 var(--regola-unita-dimensione)/1 var(--ui-font); color: var(--ui-testo);
+  text-align: center; padding: 0;
+  appearance: textfield; -moz-appearance: textfield;   /* niente frecce: si scrive (o ↑↓) */
+}
+.campo::-webkit-inner-spin-button, .campo::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.campo:focus { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* telefono: il menu si avvicina ai bordi, il pannello si stringe allo schermo */
+@media (max-width: 767px) {
+  :root { --menu-sinistra: 16px; --menu-alto: 16px; }
+}
+

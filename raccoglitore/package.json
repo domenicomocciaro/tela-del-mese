@@ -1,0 +1,12 @@
+{
+  "name": "tela-raccoglitore",
+  "private": true,
+  "type": "module",
+  "description": "Raccoglie i post pubblici in italiano da Bluesky e ne conta le emozioni (solo numeri, nessun testo salvato)",
+  "scripts": {
+    "raccogli": "node raccogli.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  }
+}
