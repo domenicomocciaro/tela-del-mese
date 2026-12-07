@@ -19,7 +19,7 @@
 |---|---|---|
 | **Raccoglitore** (script) | Ascolta Bluesky in più fasce orarie e tiene solo i post in italiano. Classifica le emozioni con un modello gratuito e salva **solo numeri**: quante emozioni di ogni tipo e le parole più frequenti. Nessun testo né autore. | ogni giorno, da solo |
 | **Analista** (agente) | Legge i dati del mese e scrive la rubrica: emozione dominante, picchi, giorni notevoli, temi, confronto col mese prima. Scrive anche la descrizione del quadro per chi usa uno screen reader. | fine mese |
-| **Pittore** (agente + generatore) | Traduce le emozioni in 5–10 proposte diverse sulla tela, nello stesso formato della tua opera (`opera.json`), con anteprima. | dopo l'Analista |
+| **Pittore** (agente + disegnatore) | Inventa 5–10 scene in stile disegno da bambino che raccontano l'umore del mese; il codice le traccia a mano sulla tela, nello stesso formato della tua opera (`opera.json`). | dopo l'Analista |
 | **Critico** (agente, consigliere) | Non sceglie: ti dà una scheda breve per ogni proposta (fedeltà ai dati, equilibrio, impatto). | dopo il Pittore |
 | **Tu** | Scegli, ritocchi a mano, pubblichi. | |
 | **Grafico social** (agente) | Dalla tela pubblicata crea l'immagine per Instagram (1080×1350) e propone didascalia e hashtag. | dopo la pubblicazione |
@@ -47,11 +47,29 @@ Volume misurato: ~7 post italiani al minuto la sera. Mancano: colori delle emozi
 - Automazione giornaliera gratuita su GitHub Actions: salva solo dati aggregati.
 - ✅ Controllo: una settimana di dati raccolti senza errori.
 
-### Fase 2 — Pittore generativo
-- Un "vocabolario di gesti" per ogni emozione: per esempio rabbia → tratti spezzati, tristezza → colature lente, gioia → curve ampie.
-- Composizioni diverse per le 5–10 proposte: a strati, giorno per giorno, a vortice, minimale…
-- Usa il motore a pastello che c'è già: il risultato si ridipinge sul sito come la tua opera.
-- ✅ Controllo: ti piacciono le proposte, guardando le anteprime.
+### Fase 2 — Pittore: disegni come quelli dei bambini
+**Decisione (8 dic 2026):** il quadro del mese è un **disegno da bambino** a pastelli: soggetti
+riconoscibili (persone, sole, nuvole, case, prato…) fatti a mano, imperfetti, con i colori "giusti"
+(sole giallo, cielo blu, prato verde). L'umore si legge da **cosa c'è nella scena** e **dalle facce**.
+Prototipo: `pittore/prototipo-bambino.mjs` → `screenshots/bambino-prova.png`.
+
+- **Come si traduce l'umore in scena** (da rifinire insieme):
+  | Emozione | Nel disegno |
+  |---|---|
+  | gioia | sole grande, sorrisi, fiori, arcobaleno, colori accesi |
+  | tristezza | nuvole, pioggia, bocche all'ingiù, lacrime, colori spenti |
+  | rabbia | temporale, fulmini, scarabocchi rossi furiosi, sopracciglia aggrottate |
+  | paura | notte, ombre, occhi grandi, colori scuri |
+  | sorpresa | fuochi d'artificio, bocche a «O», stelle, punti esclamativi |
+  | disgusto | facce con la lingua fuori, fango, verde acido |
+  | neutro | scena di tutti i giorni, colori tenui |
+  Le proporzioni del mese decidono quanto spazio prende ogni elemento (es. 60% gioia → sole grande e quasi tutti sorridono).
+- **Chi fa cosa:** il **Pittore** (agente Claude) inventa la scena a partire dalla rubrica, compresi i temi
+  del mese (es. Natale, scioperi, una partita), e la descrive come elenco di elementi e posizioni.
+  Il **disegnatore** (codice) la traccia "a mano": tremolio, cerchi che non si chiudono, riempimenti a
+  scarabocchio, nello stesso formato della tua opera, così si ridipinge sul sito.
+- **5–10 proposte** = scene diverse per lo stesso mese (famiglia al parco, città, tavola di Natale, cortile di scuola…).
+- ✅ Controllo: ti piacciono le proposte e "sembrano fatte da un bambino".
 
 ### Fase 3 — Analista, Critico e Regista
 - Agenti di Claude Code (`.claude/agents/`) e comando `/tela-del-mese`.
