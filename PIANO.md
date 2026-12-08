@@ -80,10 +80,17 @@ sono giù, il disegno prova a tirarli su; se sono felici, festeggia con loro. To
 - ✅ Controllo: ti piacciono e "sembrano fatte da un bambino".
 
 ### Fase 3 — Analista, Autore e Regista
-- Agenti di Claude Code (`.claude/agents/analista.md`, `autore.md`) e comando `/tela-del-mese`.
-- Le proposte dell'Autore finiscono in `opere/AAAA-MM/frasi.md`: tu le approvi lì (o in chat).
-- Le 3 bozze in `opere/AAAA-MM/bozze/` (immagine + tratti); quella scelta diventa l'opera del mese.
-- Numeri verificabili, nessun post citato, per la privacy.
+**Stato (8 dic 2026):** creati i due agenti, da provare quando ci saranno abbastanza dati.
+- `agenti/riassumi-mese.mjs AAAA-MM` fa i conti del mese (percentuali, picchi, settimane, parole,
+  confronto col mese prima, avvisi sul campione): l'Analista non fa conti a mano.
+- `.claude/agents/analista.md` → scrive `opere/AAAA-MM/umore.md` (solo umore, niente frasi).
+- `.claude/agents/autore.md` → scrive `opere/AAAA-MM/frasi.md`: 8 frasi con tono, simboli e perché;
+  tu segni `[x]` su quelle approvate o le correggi nel file.
+- `pittore/catalogo.json`: simboli che il Pittore sa disegnare, caratteri ammessi e limiti. L'Autore usa solo quelli.
+- **Mai uguali:** le frasi sono diverse tra loro (idee e toni diversi) e diverse da quelle dei mesi passati;
+  anche le 3 bozze dello stesso mese saranno diverse tra loro.
+- Ancora da fare: il Pittore che prepara le 3 bozze dalle frasi approvate, e il comando `/tela-del-mese`.
+- Gli agenti si trovano aprendo Claude Code nella cartella `tela-hero`.
 - ✅ Controllo: una prova completa sui dati raccolti fino a quel momento.
 
 ### Fase 4 — Sito pubblico

@@ -1,0 +1,26 @@
+{
+  "nota": "Cosa sa disegnare il Pittore (pittore/mano-bambino.js). Se aggiungi un simbolo nel codice, aggiungilo anche qui.",
+  "caratteriAmmessi": "A-Z, À È É Ì Ò Ù, 0-9, spazio e . , ! ? ' - :  (niente puntini di sospensione: usa tre punti '...')",
+  "limiti": {
+    "parolePerFrase": 8,
+    "righe": 3,
+    "caratteriPerRiga": 18,
+    "simboliPerFrase": 3
+  },
+  "simboli": {
+    "sole": "sole sorridente con i raggi. Calore, bel tempo, consolazione ('ti ho disegnato un sole').",
+    "casa": "casetta col tetto rosso e il comignolo. Casa, famiglia, rifugio, restare al caldo.",
+    "cuore": "cuore rosso pieno. Affetto, bene, amore.",
+    "stella": "stella gialla a cinque punte. Meraviglia, bravura, desideri, Natale, notte serena.",
+    "fiore": "fiore con stelo e petali. Primavera, gentilezza, rinascita.",
+    "arcobaleno": "arcobaleno a sei colori. Dopo la pioggia, speranza, 'andrà tutto bene'.",
+    "palloncino": "palloncino rosso col filo. Festa, leggerezza, compleanni.",
+    "gelato": "cono gelato rosa. Consolazione golosa, estate, ironia ('meglio un gelato').",
+    "panettone": "panettone. Dicembre, Natale, ironia golosa.",
+    "alberello": "albero di Natale con stella e palline. Dicembre, feste.",
+    "nota": "due note musicali. Cantare, ballare, festa, allegria.",
+    "sorriso": "faccina gialla che sorride. Sorridere, buonumore.",
+    "scintille": "tre piccole scintille gialle. Wow, magia, sorpresa, brillare.",
+    "braccia": "due braccia che abbracciano la frase (partono a punta sopra, mani sotto). Abbracci, affetto, 'ci sono io'. Conta come un simbolo; l'eventuale altro simbolo va sopra la frase."
+  }
+}
