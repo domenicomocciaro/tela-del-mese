@@ -1,6 +1,7 @@
 # Piano d'azione — «La tela del mese»
 
-> Ogni mese l'umore degli italiani online diventa un quadro a pastello sulla tela.
+> Ogni mese leggiamo l'umore degli italiani online e rispondiamo con un disegno da bambino
+> che prova a tirare su il morale: ironia, affetto, una frase scritta a mano.
 > L'AI propone, l'artista sceglie e firma.
 
 *Il titolo è provvisorio: il nome della rubrica lo decidiamo alla fase 4.*
@@ -14,18 +15,20 @@
 | Instagram | La **tela con l'opera del mese**, da pubblicare su un account che creerai |
 | Online | Vercel (o simile), **dopo** test di sicurezza e accessibilità |
 
-## La squadra
-| Chi | Cosa fa | Quando |
+## La squadra e il giro del mese
+| # | Chi | Cosa fa |
 |---|---|---|
-| **Raccoglitore** (script) | Ascolta Bluesky in più fasce orarie e tiene solo i post in italiano. Classifica le emozioni con un modello gratuito e salva **solo numeri**: quante emozioni di ogni tipo e le parole più frequenti. Nessun testo né autore. | ogni giorno, da solo |
-| **Analista** (agente) | Legge i dati del mese e scrive la rubrica: emozione dominante, picchi, giorni notevoli, temi, confronto col mese prima. Scrive anche la descrizione del quadro per chi usa uno screen reader. | fine mese |
-| **Pittore** (agente + disegnatore) | Inventa 5–10 scene in stile disegno da bambino che raccontano l'umore del mese; il codice le traccia a mano sulla tela, nello stesso formato della tua opera (`opera.json`). | dopo l'Analista |
-| **Critico** (agente, consigliere) | Non sceglie: ti dà una scheda breve per ogni proposta (fedeltà ai dati, equilibrio, impatto). | dopo il Pittore |
-| **Tu** | Scegli, ritocchi a mano, pubblichi. | |
-| **Grafico social** (agente) | Dalla tela pubblicata crea l'immagine per Instagram (1080×1350) e propone didascalia e hashtag. | dopo la pubblicazione |
-| **Guardiano** (agente QA) | Prima di ogni messa online prova ad attaccare il sito e ne testa l'accessibilità. Se trova problemi, blocca la pubblicazione. | prima di ogni deploy |
+| 0 | **Raccoglitore** (script, ogni giorno da solo) | Ascolta Bluesky, tiene i post in italiano, salva **solo numeri** (emozioni, parole frequenti). Nessun testo né autore. |
+| 1 | **Analista** (agente) | Legge i dati del mese e **rileva l'umore**: emozione dominante, picchi, temi del mese, confronto col mese prima. Scrive una scheda breve. |
+| 2 | **Autore** (agente) | In base all'umore scrive **5–10 frasi brevi** che provano a tirare su il morale (ironia, affetto) e per ognuna **suggerisce fino a 3 simboli** coerenti, scelti dall'elenco di quelli che il disegnatore sa fare. |
+| 3 | **Tu — controllo qualità** | Approvi, scarti o correggi frasi e simboli. |
+| 4 | **Pittore** (disegnatore) | Con frasi e simboli approvati prepara **3 bozze** sulla tela. |
+| 5 | **Tu — scelta** | Approvi una bozza, chiedi di **rifarla**, oppure la **ritocchi** tu con la modalità artista. |
+| 6 | **Grafico social** (agente) | Dalla tela pubblicata crea l'immagine per Instagram (1080×1350) e propone didascalia e hashtag. |
+| 7 | **Guardiano** (agente QA) | Prima di ogni messa online prova ad attaccare il sito e ne testa l'accessibilità; se trova problemi, blocca la pubblicazione. |
 
-Il **Regista** è un comando unico in Claude Code (es. `/tela-del-mese`) che chiama gli agenti in ordine e si ferma quando tocca a te.
+Il **Regista** è un comando unico in Claude Code (es. `/tela-del-mese`) che chiama gli agenti in ordine e
+**si ferma ai punti 3 e 5**, quando tocca a te.
 
 ## Fasi (una alla volta, ognuna finisce con qualcosa da vedere)
 
@@ -47,33 +50,40 @@ Volume misurato: ~7 post italiani al minuto la sera. Mancano: colori delle emozi
 - Automazione giornaliera gratuita su GitHub Actions: salva solo dati aggregati.
 - ✅ Controllo: una settimana di dati raccolti senza errori.
 
-### Fase 2 — Pittore: disegni come quelli dei bambini
-**Decisione (8 dic 2026):** il quadro del mese è un **disegno da bambino** a pastelli: soggetti
-riconoscibili (persone, sole, nuvole, case, prato…) fatti a mano, imperfetti, con i colori "giusti"
-(sole giallo, cielo blu, prato verde). L'umore si legge da **cosa c'è nella scena** e **dalle facce**.
-Prototipo: `pittore/prototipo-bambino.mjs` → `screenshots/bambino-prova.png`.
+### Fase 2 — Pittore: biglietti da bambino che tirano su il morale
+**Decisione (8 dic 2026, aggiornata):** il quadro non *ritrae* l'umore, gli **risponde**. Se gli italiani
+sono giù, il disegno prova a tirarli su; se sono felici, festeggia con loro. Tono: **ironia e affetto**.
+- **Composizione:** foglio bianco (niente cielo colorato, niente persone).
+  - **Frase al centro, in nero**, scritta a mano in stampatello maiuscolo: storta, lettere di misura
+    diversa, ogni tanto una lettera allo specchio (TRAИQUILLI). Al massimo ~6–8 parole su 2–3 righe.
+  - **Al massimo 3 simboli**, legati a quello che dice la frase, colorati coi colori "giusti",
+    messi intorno al testo (in alto a sinistra, in basso a destra, sotto).
+  - Niente contraddizioni (es. niente sole e pioggia insieme).
+- **Simboli che il disegnatore sa fare** (si allarga quando serve): sole, casa, cuore, stella, fiore,
+  arcobaleno, palloncino, gelato, panettone, alberello di Natale, nota musicale, faccina che sorride, scintille.
+  - **braccia** (approvato l'8 dic 2026): due braccia che partono a punta sopra la frase, scendono
+    lungo i fianchi e chiudono le mani sotto, come per stringerla. Per le frasi d'affetto; conta come
+    uno dei 3 simboli, e l'eventuale altro simbolo va sopra, tra le punte. Prova: `screenshots/abbraccio-7.png`.
+- **Come l'umore guida la frase** (indicazioni per l'Autore):
+  | Umore del mese | Risposta | Esempio | Simboli |
+  |---|---|---|---|
+  | tristezza | affetto, consolazione | «TI VEDO GIÙ, TI HO DISEGNATO UN SOLE!» | sole |
+  | rabbia | ironia che sdrammatizza | «RESPIRA… E MANGIA UN GELATO» | gelato |
+  | paura | coraggio, protezione | «NON AVERE PAURA, CI SONO IO» | cuore, stella |
+  | gioia | festa, condivisione | «CHE BELLO! BALLIAMO?» | nota, palloncino |
+  | sorpresa | meraviglia | «WOW!» | scintille, stella |
+  | disgusto | ironia leggera | «BLEAH! MEGLIO UN GELATO» | gelato, scintille |
+  | neutro | una carezza qualunque | «UN ABBRACCIO GRANDE COSÌ» | braccia, cuore |
+  Più i **temi del mese** (es. dicembre → «TRANQUILLI, MANCA POCO AL PANETTONE!» con panettone e alberello).
+- Disegnatore: `pittore/mano-bambino.js` → `disegnaScena(seme, { frase, simboli })`.
+  Prove: `screenshots/frase-3.png`, `frase-11.png`, `frase-7.png`, `frase-5.png`.
+- ✅ Controllo: ti piacciono e "sembrano fatte da un bambino".
 
-- **Come si traduce l'umore in scena** (da rifinire insieme):
-  | Emozione | Nel disegno |
-  |---|---|
-  | gioia | sole grande, sorrisi, fiori, arcobaleno, colori accesi |
-  | tristezza | nuvole, pioggia, bocche all'ingiù, lacrime, colori spenti |
-  | rabbia | temporale, fulmini, scarabocchi rossi furiosi, sopracciglia aggrottate |
-  | paura | notte, ombre, occhi grandi, colori scuri |
-  | sorpresa | fuochi d'artificio, bocche a «O», stelle, punti esclamativi |
-  | disgusto | facce con la lingua fuori, fango, verde acido |
-  | neutro | scena di tutti i giorni, colori tenui |
-  Le proporzioni del mese decidono quanto spazio prende ogni elemento (es. 60% gioia → sole grande e quasi tutti sorridono).
-- **Chi fa cosa:** il **Pittore** (agente Claude) inventa la scena a partire dalla rubrica, compresi i temi
-  del mese (es. Natale, scioperi, una partita), e la descrive come elenco di elementi e posizioni.
-  Il **disegnatore** (codice) la traccia "a mano": tremolio, cerchi che non si chiudono, riempimenti a
-  scarabocchio, nello stesso formato della tua opera, così si ridipinge sul sito.
-- **5–10 proposte** = scene diverse per lo stesso mese (famiglia al parco, città, tavola di Natale, cortile di scuola…).
-- ✅ Controllo: ti piacciono le proposte e "sembrano fatte da un bambino".
-
-### Fase 3 — Analista, Critico e Regista
-- Agenti di Claude Code (`.claude/agents/`) e comando `/tela-del-mese`.
-- Rubrica in italiano, con fonti e numeri verificabili. Nessun post citato per esteso, per la privacy.
+### Fase 3 — Analista, Autore e Regista
+- Agenti di Claude Code (`.claude/agents/analista.md`, `autore.md`) e comando `/tela-del-mese`.
+- Le proposte dell'Autore finiscono in `opere/AAAA-MM/frasi.md`: tu le approvi lì (o in chat).
+- Le 3 bozze in `opere/AAAA-MM/bozze/` (immagine + tratti); quella scelta diventa l'opera del mese.
+- Numeri verificabili, nessun post citato, per la privacy.
 - ✅ Controllo: una prova completa sui dati raccolti fino a quel momento.
 
 ### Fase 4 — Sito pubblico
@@ -113,11 +123,12 @@ Prototipo: `pittore/prototipo-bambino.mjs` → `screenshots/bambino-prova.png`.
 
 ### Fase 8 — Il rito mensile
 1. Il primo del mese lanci `/tela-del-mese`.
-2. Leggi la rubrica e scegli tra le proposte.
-3. Ritocchi e pubblichi.
-4. Il Guardiano controlla.
-5. Il sito va online.
-6. Esporti l'immagine e la pubblichi su Instagram.
+2. L'Analista rileva l'umore, l'Autore propone frasi e simboli.
+3. **Tu** approvi frasi e simboli.
+4. Il Pittore prepara 3 bozze.
+5. **Tu** ne approvi una, la fai rifare o la ritocchi, poi pubblichi.
+6. Il Guardiano controlla e il sito va online.
+7. Esporti l'immagine e la pubblichi su Instagram.
 
 ## Regole che valgono sempre
 - **Privacy:** solo numeri aggregati, mai testi o nomi di chi scrive.
