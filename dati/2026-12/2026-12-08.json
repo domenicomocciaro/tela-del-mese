@@ -19,26 +19,31 @@
    "inizio": "2026-12-08T19:29:37.459Z",
    "fine": "2026-12-08T19:49:38.166Z",
    "post": 246
+  },
+  {
+   "inizio": "2026-12-08T21:58:53.023Z",
+   "fine": "2026-12-08T22:18:53.150Z",
+   "post": 197
   }
  ],
- "post": 514,
+ "post": 711,
  "emozioni": {
-  "gioia": 150,
-  "rabbia": 47,
-  "tristezza": 13,
-  "paura": 4,
-  "sorpresa": 59,
+  "gioia": 197,
+  "rabbia": 58,
+  "tristezza": 15,
+  "paura": 5,
+  "sorpresa": 76,
   "disgusto": 1,
-  "neutro": 240
+  "neutro": 359
  },
  "intensita": {
-  "gioia": 98.0205,
-  "rabbia": 17.1676,
-  "tristezza": 6.7761,
-  "paura": 2.1182,
-  "sorpresa": 29.4327,
+  "gioia": 128.8967,
+  "rabbia": 20.8259,
+  "tristezza": 8.5893,
+  "paura": 3.0375,
+  "sorpresa": 37.6649,
   "disgusto": 0.3626,
-  "neutro": 177.7607
+  "neutro": 271.748
  },
  "ore": [
   {
@@ -240,90 +245,106 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
+   "gioia": 7,
    "rabbia": 0,
    "tristezza": 0,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 2,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 4
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
+   "gioia": 40,
+   "rabbia": 11,
+   "tristezza": 2,
+   "paura": 1,
+   "sorpresa": 15,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 115
   }
  ],
  "sfumature": {
-  "neutral": 309,
+  "neutral": 447,
   "remorse": 4,
-  "sadness": 4,
-  "approval": 68,
-  "admiration": 51,
-  "disapproval": 30,
-  "gratitude": 11,
-  "confusion": 26,
-  "love": 19,
+  "sadness": 6,
+  "approval": 89,
+  "admiration": 68,
+  "disapproval": 35,
+  "gratitude": 13,
+  "confusion": 32,
+  "love": 22,
   "excitement": 7,
-  "amusement": 9,
-  "curiosity": 35,
-  "optimism": 11,
-  "anger": 8,
-  "annoyance": 30,
-  "realization": 19,
-  "surprise": 6,
-  "caring": 7,
-  "joy": 5,
-  "disappointment": 6,
-  "fear": 5,
+  "amusement": 13,
+  "curiosity": 42,
+  "optimism": 14,
+  "anger": 9,
+  "annoyance": 37,
+  "realization": 25,
+  "surprise": 9,
+  "caring": 9,
+  "joy": 8,
+  "disappointment": 7,
+  "fear": 6,
   "embarrassment": 4,
   "disgust": 3,
-  "desire": 4
+  "desire": 5
  },
  "parole": {
-  "prima": {
-   "post": 11,
+  "dell": {
+   "post": 15,
    "emozioni": {
-    "gioia": 3,
-    "neutro": 6,
+    "gioia": 4,
+    "neutro": 7,
+    "sorpresa": 2,
+    "rabbia": 2
+   }
+  },
+  "prima": {
+   "post": 14,
+   "emozioni": {
+    "gioia": 5,
+    "neutro": 7,
     "sorpresa": 1,
     "rabbia": 1
    }
   },
-  "dell": {
-   "post": 10,
+  "grazie": {
+   "post": 11,
    "emozioni": {
-    "gioia": 2,
-    "neutro": 5,
-    "sorpresa": 2,
-    "rabbia": 1
+    "neutro": 3,
+    "gioia": 8
    }
   },
   "bella": {
-   "post": 9,
+   "post": 10,
    "emozioni": {
-    "gioia": 8,
+    "gioia": 9,
     "rabbia": 1
    }
   },
-  "grazie": {
-   "post": 9,
-   "emozioni": {
-    "neutro": 2,
-    "gioia": 7
-   }
-  },
   "dopo": {
-   "post": 9,
+   "post": 10,
    "emozioni": {
-    "neutro": 3,
+    "neutro": 4,
     "sorpresa": 2,
     "gioia": 1,
     "rabbia": 3
+   }
+  },
+  "what": {
+   "post": 9,
+   "emozioni": {
+    "sorpresa": 4,
+    "neutro": 3,
+    "gioia": 2
+   }
+  },
+  "have": {
+   "post": 9,
+   "emozioni": {
+    "tristezza": 1,
+    "neutro": 2,
+    "gioia": 6
    }
   },
   "europa": {
@@ -333,18 +354,47 @@
     "gioia": 2
    }
   },
+  "like": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 4,
+    "sorpresa": 2,
+    "rabbia": 1,
+    "gioia": 1
+   }
+  },
   "casa": {
-   "post": 6,
+   "post": 7,
    "emozioni": {
     "gioia": 3,
-    "neutro": 3
+    "neutro": 4
    }
   },
   "hair": {
-   "post": 6,
+   "post": 7,
    "emozioni": {
     "neutro": 5,
+    "gioia": 2
+   }
+  },
+  "good": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 3
+   }
+  },
+  "from": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 6,
     "gioia": 1
+   }
+  },
+  "#myfavouritetrailers": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
    }
   },
   "colpa": {
@@ -372,41 +422,60 @@
     "neutro": 4
    }
   },
-  "what": {
-   "post": 5,
-   "emozioni": {
-    "sorpresa": 2,
-    "neutro": 1,
-    "gioia": 2
-   }
-  },
-  "good": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 4,
-    "gioia": 1
-   }
-  },
-  "from": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 5
-   }
-  },
-  "have": {
-   "post": 5,
-   "emozioni": {
-    "tristezza": 1,
-    "neutro": 1,
-    "gioia": 3
-   }
-  },
   "escalation": {
    "post": 5,
    "emozioni": {
     "sorpresa": 2,
     "neutro": 2,
     "rabbia": 1
+   }
+  },
+  "sull": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "sotto": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "they": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 1,
+    "sorpresa": 1,
+    "tristezza": 1,
+    "gioia": 1,
+    "rabbia": 1
+   }
+  },
+  "sarà": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 2,
+    "rabbia": 1,
+    "gioia": 2
+   }
+  },
+  "rating": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "#faggot": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "#exposedfaggot": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
    }
   }
  }
