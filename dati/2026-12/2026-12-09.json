@@ -9,26 +9,31 @@
    "inizio": "2026-12-09T00:09:20.265Z",
    "fine": "2026-12-09T00:29:21.535Z",
    "post": 52
+  },
+  {
+   "inizio": "2026-12-09T01:52:47.034Z",
+   "fine": "2026-12-09T02:12:47.374Z",
+   "post": 48
   }
  ],
- "post": 52,
+ "post": 100,
  "emozioni": {
-  "gioia": 13,
-  "rabbia": 4,
-  "tristezza": 5,
+  "gioia": 25,
+  "rabbia": 7,
+  "tristezza": 6,
   "paura": 0,
-  "sorpresa": 3,
+  "sorpresa": 6,
   "disgusto": 0,
-  "neutro": 27
+  "neutro": 56
  },
  "intensita": {
-  "gioia": 5.9744,
-  "rabbia": 1.5238,
-  "tristezza": 2.8345,
+  "gioia": 13.4479,
+  "rabbia": 2.7988,
+  "tristezza": 3.1298,
   "paura": 0,
-  "sorpresa": 1.1252,
+  "sorpresa": 2.8575,
   "disgusto": 0,
-  "neutro": 23.1948
+  "neutro": 50.4766
  },
  "ore": [
   {
@@ -50,22 +55,22 @@
    "neutro": 27
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
+   "gioia": 4,
+   "rabbia": 2,
    "tristezza": 0,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 1,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 9
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 8,
+   "rabbia": 1,
+   "tristezza": 1,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 2,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 20
   },
   {
    "gioia": 0,
@@ -249,22 +254,50 @@
   }
  ],
  "sfumature": {
-  "neutral": 42,
+  "neutral": 78,
   "desire": 1,
-  "disapproval": 4,
-  "curiosity": 1,
-  "disappointment": 2,
-  "approval": 11,
+  "disapproval": 5,
+  "curiosity": 2,
+  "disappointment": 3,
+  "approval": 14,
   "sadness": 4,
   "grief": 1,
-  "annoyance": 2,
-  "gratitude": 1,
+  "annoyance": 4,
+  "gratitude": 2,
   "amusement": 1,
-  "caring": 1,
+  "caring": 2,
   "confusion": 1,
-  "realization": 2,
-  "admiration": 1,
-  "joy": 1
+  "realization": 5,
+  "admiration": 7,
+  "joy": 1,
+  "surprise": 1,
+  "excitement": 1,
+  "love": 1
  },
- "parole": {}
+ "parole": {
+  "microsmeta": {
+   "post": 14,
+   "emozioni": {
+    "neutro": 14
+   }
+  },
+  "dblog": {
+   "post": 14,
+   "emozioni": {
+    "neutro": 14
+   }
+  },
+  "artico": {
+   "post": 14,
+   "emozioni": {
+    "neutro": 14
+   }
+  },
+  "#microsmeta": {
+   "post": 14,
+   "emozioni": {
+    "neutro": 14
+   }
+  }
+ }
 }
