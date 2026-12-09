@@ -24,26 +24,31 @@
    "inizio": "2026-12-09T06:48:46.418Z",
    "fine": "2026-12-09T07:08:46.842Z",
    "post": 202
+  },
+  {
+   "inizio": "2026-12-09T22:24:39.543Z",
+   "fine": "2026-12-09T22:44:39.838Z",
+   "post": 103
   }
  ],
- "post": 339,
+ "post": 442,
  "emozioni": {
-  "gioia": 85,
-  "rabbia": 20,
-  "tristezza": 10,
+  "gioia": 106,
+  "rabbia": 26,
+  "tristezza": 12,
   "paura": 3,
-  "sorpresa": 39,
+  "sorpresa": 45,
   "disgusto": 0,
-  "neutro": 182
+  "neutro": 250
  },
  "intensita": {
-  "gioia": 50.2591,
-  "rabbia": 7.7585,
-  "tristezza": 5.2911,
+  "gioia": 65.4714,
+  "rabbia": 10.1578,
+  "tristezza": 5.8254,
   "paura": 1.9252,
-  "sorpresa": 18.3651,
+  "sorpresa": 21.7068,
   "disgusto": 0,
-  "neutro": 156.277
+  "neutro": 213.135
  },
  "ore": [
   {
@@ -254,39 +259,39 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 21,
+   "rabbia": 6,
+   "tristezza": 2,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 6,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 68
   }
  ],
  "sfumature": {
-  "neutral": 239,
-  "desire": 1,
-  "disapproval": 15,
-  "curiosity": 22,
-  "disappointment": 5,
-  "approval": 32,
+  "neutral": 313,
+  "desire": 2,
+  "disapproval": 18,
+  "curiosity": 27,
+  "disappointment": 7,
+  "approval": 38,
   "sadness": 8,
   "grief": 1,
-  "annoyance": 11,
-  "gratitude": 6,
+  "annoyance": 16,
+  "gratitude": 9,
   "amusement": 3,
-  "caring": 8,
-  "confusion": 16,
-  "realization": 12,
-  "admiration": 26,
-  "joy": 6,
-  "surprise": 3,
-  "excitement": 8,
-  "love": 11,
+  "caring": 9,
+  "confusion": 17,
+  "realization": 13,
+  "admiration": 37,
+  "joy": 10,
+  "surprise": 4,
+  "excitement": 11,
+  "love": 14,
   "remorse": 1,
   "anger": 2,
   "fear": 3,
-  "optimism": 5
+  "optimism": 6
  },
  "parole": {
   "buongiorno": {
@@ -328,6 +333,20 @@
     "neutro": 11
    }
   },
+  "grazie": {
+   "post": 8,
+   "emozioni": {
+    "sorpresa": 1,
+    "gioia": 7
+   }
+  },
+  "dell": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 6,
+    "sorpresa": 1
+   }
+  },
   "#myfavouritetrailers": {
    "post": 6,
    "emozioni": {
@@ -346,21 +365,13 @@
     "neutro": 5
    }
   },
-  "grazie": {
-   "post": 5,
-   "emozioni": {
-    "sorpresa": 1,
-    "gioia": 4
-   }
-  },
-  "dell": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 4,
-    "sorpresa": 1
-   }
-  },
   "december": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "prima": {
    "post": 5,
    "emozioni": {
     "neutro": 5
