@@ -14,26 +14,31 @@
    "inizio": "2026-12-10T04:17:23.612Z",
    "fine": "2026-12-10T04:37:23.943Z",
    "post": 40
+  },
+  {
+   "inizio": "2026-12-10T06:17:27.521Z",
+   "fine": "2026-12-10T06:37:28.303Z",
+   "post": 177
   }
  ],
- "post": 84,
+ "post": 261,
  "emozioni": {
-  "gioia": 21,
-  "rabbia": 7,
-  "tristezza": 2,
-  "paura": 0,
-  "sorpresa": 8,
+  "gioia": 68,
+  "rabbia": 17,
+  "tristezza": 4,
+  "paura": 1,
+  "sorpresa": 23,
   "disgusto": 0,
-  "neutro": 46
+  "neutro": 148
  },
  "intensita": {
-  "gioia": 11.9577,
-  "rabbia": 3.5283,
-  "tristezza": 1.103,
-  "paura": 0,
-  "sorpresa": 3.8748,
+  "gioia": 39.1038,
+  "rabbia": 6.9526,
+  "tristezza": 2.1871,
+  "paura": 0.204,
+  "sorpresa": 10.3357,
   "disgusto": 0,
-  "neutro": 38.6863
+  "neutro": 118.0297
  },
  "ore": [
   {
@@ -100,13 +105,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
+   "gioia": 47,
+   "rabbia": 10,
+   "tristezza": 2,
+   "paura": 1,
+   "sorpresa": 15,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 102
   },
   {
    "gioia": 0,
@@ -254,24 +259,30 @@
   }
  ],
  "sfumature": {
-  "neutral": 57,
-  "disapproval": 3,
-  "curiosity": 6,
+  "neutral": 179,
+  "disapproval": 9,
+  "curiosity": 18,
   "remorse": 2,
-  "caring": 1,
-  "sadness": 1,
-  "annoyance": 4,
-  "approval": 12,
-  "excitement": 1,
-  "anger": 3,
-  "admiration": 9,
-  "realization": 2,
-  "joy": 1,
-  "surprise": 2,
-  "love": 1,
-  "gratitude": 1,
-  "confusion": 1,
-  "amusement": 1
+  "caring": 4,
+  "sadness": 2,
+  "annoyance": 7,
+  "approval": 30,
+  "excitement": 5,
+  "anger": 5,
+  "admiration": 24,
+  "realization": 7,
+  "joy": 8,
+  "surprise": 3,
+  "love": 4,
+  "gratitude": 3,
+  "confusion": 5,
+  "amusement": 2,
+  "grief": 1,
+  "desire": 1,
+  "optimism": 2,
+  "fear": 1,
+  "embarrassment": 1,
+  "disappointment": 1
  },
  "parole": {
   "microsmeta": {
@@ -298,7 +309,41 @@
     "neutro": 15
    }
   },
+  "buongiorno": {
+   "post": 12,
+   "emozioni": {
+    "neutro": 9,
+    "gioia": 3
+   }
+  },
   "dell": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 8
+   }
+  },
+  "società": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 3,
+    "gioia": 1,
+    "sorpresa": 1
+   }
+  },
+  "politica": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "paura": 1
+   }
+  },
+  "intelligenza": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "artificiale": {
    "post": 5,
    "emozioni": {
     "neutro": 5
