@@ -19,26 +19,31 @@
    "inizio": "2026-12-10T06:17:27.521Z",
    "fine": "2026-12-10T06:37:28.303Z",
    "post": 177
+  },
+  {
+   "inizio": "2026-12-10T08:17:43.109Z",
+   "fine": "2026-12-10T08:37:43.635Z",
+   "post": 205
   }
  ],
- "post": 261,
+ "post": 466,
  "emozioni": {
-  "gioia": 68,
-  "rabbia": 17,
-  "tristezza": 4,
-  "paura": 1,
-  "sorpresa": 23,
+  "gioia": 113,
+  "rabbia": 34,
+  "tristezza": 13,
+  "paura": 3,
+  "sorpresa": 44,
   "disgusto": 0,
-  "neutro": 148
+  "neutro": 259
  },
  "intensita": {
-  "gioia": 39.1038,
-  "rabbia": 6.9526,
-  "tristezza": 2.1871,
-  "paura": 0.204,
-  "sorpresa": 10.3357,
+  "gioia": 64.9675,
+  "rabbia": 13.5374,
+  "tristezza": 8.2049,
+  "paura": 0.824,
+  "sorpresa": 21.2408,
   "disgusto": 0,
-  "neutro": 118.0297
+  "neutro": 210.7839
  },
  "ore": [
   {
@@ -123,13 +128,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
+   "gioia": 45,
+   "rabbia": 17,
+   "tristezza": 9,
+   "paura": 2,
+   "sorpresa": 21,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 111
   },
   {
    "gioia": 0,
@@ -259,32 +264,41 @@
   }
  ],
  "sfumature": {
-  "neutral": 179,
-  "disapproval": 9,
-  "curiosity": 18,
-  "remorse": 2,
+  "neutral": 320,
+  "disapproval": 19,
+  "curiosity": 31,
+  "remorse": 3,
   "caring": 4,
-  "sadness": 2,
-  "annoyance": 7,
-  "approval": 30,
-  "excitement": 5,
-  "anger": 5,
-  "admiration": 24,
-  "realization": 7,
-  "joy": 8,
-  "surprise": 3,
-  "love": 4,
-  "gratitude": 3,
-  "confusion": 5,
-  "amusement": 2,
-  "grief": 1,
+  "sadness": 8,
+  "annoyance": 18,
+  "approval": 54,
+  "excitement": 11,
+  "anger": 7,
+  "admiration": 37,
+  "realization": 14,
+  "joy": 9,
+  "surprise": 4,
+  "love": 6,
+  "gratitude": 8,
+  "confusion": 10,
+  "amusement": 4,
+  "grief": 4,
   "desire": 1,
-  "optimism": 2,
-  "fear": 1,
-  "embarrassment": 1,
-  "disappointment": 1
+  "optimism": 5,
+  "fear": 3,
+  "embarrassment": 2,
+  "disappointment": 5,
+  "pride": 1
  },
  "parole": {
+  "buongiorno": {
+   "post": 20,
+   "emozioni": {
+    "neutro": 13,
+    "gioia": 6,
+    "sorpresa": 1
+   }
+  },
   "microsmeta": {
    "post": 15,
    "emozioni": {
@@ -309,32 +323,46 @@
     "neutro": 15
    }
   },
-  "buongiorno": {
-   "post": 12,
-   "emozioni": {
-    "neutro": 9,
-    "gioia": 3
-   }
-  },
   "dell": {
-   "post": 8,
+   "post": 15,
    "emozioni": {
-    "neutro": 8
-   }
-  },
-  "società": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 3,
-    "gioia": 1,
-    "sorpresa": 1
+    "neutro": 12,
+    "gioia": 2,
+    "tristezza": 1
    }
   },
   "politica": {
-   "post": 5,
+   "post": 11,
    "emozioni": {
-    "neutro": 4,
-    "paura": 1
+    "neutro": 6,
+    "paura": 1,
+    "rabbia": 1,
+    "sorpresa": 2,
+    "gioia": 1
+   }
+  },
+  "anni": {
+   "post": 7,
+   "emozioni": {
+    "tristezza": 2,
+    "gioia": 1,
+    "neutro": 3,
+    "sorpresa": 1
+   }
+  },
+  "società": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 3,
+    "gioia": 1,
+    "sorpresa": 2
+   }
+  },
+  "artificiale": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 5,
+    "sorpresa": 1
    }
   },
   "intelligenza": {
@@ -343,7 +371,50 @@
     "neutro": 5
    }
   },
-  "artificiale": {
+  "italia": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 3,
+    "rabbia": 1,
+    "gioia": 1
+   }
+  },
+  "nell": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "tristezza": 1
+   }
+  },
+  "natale": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "dicembre": {
+   "post": 5,
+   "emozioni": {
+    "sorpresa": 2,
+    "neutro": 3
+   }
+  },
+  "giorno": {
+   "post": 5,
+   "emozioni": {
+    "sorpresa": 1,
+    "neutro": 4
+   }
+  },
+  "know": {
+   "post": 5,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 2,
+    "sorpresa": 1
+   }
+  },
+  "primo": {
    "post": 5,
    "emozioni": {
     "neutro": 5
