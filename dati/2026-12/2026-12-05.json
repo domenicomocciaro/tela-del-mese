@@ -9,9 +9,14 @@
    "inizio": "2026-12-08T21:58:53.023Z",
    "fine": "2026-12-08T22:18:53.150Z",
    "post": 2
+  },
+  {
+   "inizio": "2026-12-11T09:45:02.959Z",
+   "fine": "2026-12-11T10:05:03.370Z",
+   "post": 1
   }
  ],
- "post": 2,
+ "post": 3,
  "emozioni": {
   "gioia": 0,
   "rabbia": 0,
@@ -19,7 +24,7 @@
   "paura": 0,
   "sorpresa": 0,
   "disgusto": 0,
-  "neutro": 2
+  "neutro": 3
  },
  "intensita": {
   "gioia": 0,
@@ -28,7 +33,7 @@
   "paura": 0,
   "sorpresa": 0,
   "disgusto": 0,
-  "neutro": 1.6725
+  "neutro": 2.6602
  },
  "ore": [
   {
@@ -128,7 +133,7 @@
    "paura": 0,
    "sorpresa": 0,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 1
   },
   {
    "gioia": 0,
@@ -249,7 +254,7 @@
   }
  ],
  "sfumature": {
-  "neutral": 2
+  "neutral": 3
  },
  "parole": {}
 }
