@@ -9,26 +9,31 @@
    "inizio": "2026-12-12T00:27:21.546Z",
    "fine": "2026-12-12T00:47:22.788Z",
    "post": 57
+  },
+  {
+   "inizio": "2026-12-12T03:29:02.941Z",
+   "fine": "2026-12-12T03:49:03.158Z",
+   "post": 41
   }
  ],
- "post": 57,
+ "post": 98,
  "emozioni": {
-  "gioia": 14,
-  "rabbia": 1,
-  "tristezza": 1,
+  "gioia": 17,
+  "rabbia": 5,
+  "tristezza": 2,
   "paura": 0,
-  "sorpresa": 4,
+  "sorpresa": 6,
   "disgusto": 0,
-  "neutro": 37
+  "neutro": 68
  },
  "intensita": {
-  "gioia": 8.0229,
-  "rabbia": 0.3448,
-  "tristezza": 0.391,
+  "gioia": 10.3373,
+  "rabbia": 1.4866,
+  "tristezza": 0.9455,
   "paura": 0,
-  "sorpresa": 2.5033,
+  "sorpresa": 3.6656,
   "disgusto": 0,
-  "neutro": 27.4016
+  "neutro": 55.4294
  },
  "ore": [
   {
@@ -68,13 +73,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 3,
+   "rabbia": 4,
+   "tristezza": 1,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 2,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 31
   },
   {
    "gioia": 0,
@@ -250,16 +255,159 @@
  ],
  "sfumature": {
   "amusement": 3,
-  "neutral": 43,
-  "joy": 1,
-  "curiosity": 5,
+  "neutral": 79,
+  "joy": 2,
+  "curiosity": 6,
   "gratitude": 1,
-  "admiration": 4,
+  "admiration": 5,
   "love": 1,
   "approval": 5,
   "confusion": 2,
-  "embarrassment": 1,
-  "annoyance": 2
+  "embarrassment": 2,
+  "annoyance": 5,
+  "surprise": 1,
+  "excitement": 1,
+  "disapproval": 2,
+  "sadness": 1
  },
- "parole": {}
+ "parole": {
+  "microsmeta": {
+   "post": 16,
+   "emozioni": {
+    "neutro": 16
+   }
+  },
+  "dblog": {
+   "post": 16,
+   "emozioni": {
+    "neutro": 16
+   }
+  },
+  "artico": {
+   "post": 16,
+   "emozioni": {
+    "neutro": 16
+   }
+  },
+  "#microsmeta": {
+   "post": 16,
+   "emozioni": {
+    "neutro": 16
+   }
+  },
+  "pianeta": {
+   "post": 9,
+   "emozioni": {
+    "neutro": 9
+   }
+  },
+  "#scienzaespazio": {
+   "post": 9,
+   "emozioni": {
+    "neutro": 9
+   }
+  },
+  "anni": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "urano": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "gigante": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "adagiato": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "verde": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "azzurro": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "ruota": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "coricato": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "fianco": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "settimo": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "sistema": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "solare": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "presenta": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "caratteristica": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "unica": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "asse": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "inclinato": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  }
+ }
 }
