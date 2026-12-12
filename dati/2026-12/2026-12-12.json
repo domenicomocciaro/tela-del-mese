@@ -14,26 +14,31 @@
    "inizio": "2026-12-12T03:29:02.941Z",
    "fine": "2026-12-12T03:49:03.158Z",
    "post": 41
+  },
+  {
+   "inizio": "2026-12-12T06:37:24.108Z",
+   "fine": "2026-12-12T06:57:24.281Z",
+   "post": 164
   }
  ],
- "post": 98,
+ "post": 262,
  "emozioni": {
-  "gioia": 17,
-  "rabbia": 5,
-  "tristezza": 2,
+  "gioia": 59,
+  "rabbia": 11,
+  "tristezza": 9,
   "paura": 0,
-  "sorpresa": 6,
+  "sorpresa": 24,
   "disgusto": 0,
-  "neutro": 68
+  "neutro": 159
  },
  "intensita": {
-  "gioia": 10.3373,
-  "rabbia": 1.4866,
-  "tristezza": 0.9455,
+  "gioia": 33.7843,
+  "rabbia": 3.5061,
+  "tristezza": 4.474,
   "paura": 0,
-  "sorpresa": 3.6656,
+  "sorpresa": 12.0067,
   "disgusto": 0,
-  "neutro": 55.4294
+  "neutro": 128.1088
  },
  "ore": [
   {
@@ -100,13 +105,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 42,
+   "rabbia": 6,
+   "tristezza": 7,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 18,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 91
   },
   {
    "gioia": 0,
@@ -254,21 +259,27 @@
   }
  ],
  "sfumature": {
-  "amusement": 3,
-  "neutral": 79,
-  "joy": 2,
-  "curiosity": 6,
-  "gratitude": 1,
-  "admiration": 5,
-  "love": 1,
-  "approval": 5,
-  "confusion": 2,
-  "embarrassment": 2,
-  "annoyance": 5,
-  "surprise": 1,
-  "excitement": 1,
-  "disapproval": 2,
-  "sadness": 1
+  "amusement": 4,
+  "neutral": 195,
+  "joy": 7,
+  "curiosity": 19,
+  "gratitude": 4,
+  "admiration": 17,
+  "love": 4,
+  "approval": 27,
+  "confusion": 8,
+  "embarrassment": 3,
+  "annoyance": 11,
+  "surprise": 3,
+  "excitement": 3,
+  "disapproval": 8,
+  "sadness": 4,
+  "caring": 4,
+  "realization": 5,
+  "disappointment": 4,
+  "optimism": 1,
+  "desire": 2,
+  "anger": 1
  },
  "parole": {
   "microsmeta": {
@@ -307,10 +318,24 @@
     "neutro": 9
    }
   },
-  "anni": {
-   "post": 6,
+  "youtube": {
+   "post": 9,
    "emozioni": {
-    "neutro": 6
+    "neutro": 9
+   }
+  },
+  "anni": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 7,
+    "rabbia": 1
+   }
+  },
+  "dell": {
+   "post": 7,
+   "emozioni": {
+    "rabbia": 2,
+    "neutro": 5
    }
   },
   "urano": {
@@ -407,6 +432,19 @@
    "post": 6,
    "emozioni": {
     "neutro": 6
+   }
+  },
+  "live": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "buongiorno": {
+   "post": 5,
+   "emozioni": {
+    "gioia": 1,
+    "neutro": 4
    }
   }
  }
