@@ -19,26 +19,31 @@
    "inizio": "2026-12-13T05:16:59.636Z",
    "fine": "2026-12-13T05:37:00.575Z",
    "post": 52
+  },
+  {
+   "inizio": "2026-12-13T06:27:52.951Z",
+   "fine": "2026-12-13T06:47:55.404Z",
+   "post": 95
   }
  ],
- "post": 213,
+ "post": 308,
  "emozioni": {
-  "gioia": 54,
-  "rabbia": 10,
-  "tristezza": 5,
+  "gioia": 80,
+  "rabbia": 16,
+  "tristezza": 6,
   "paura": 1,
-  "sorpresa": 25,
+  "sorpresa": 31,
   "disgusto": 1,
-  "neutro": 117
+  "neutro": 173
  },
  "intensita": {
-  "gioia": 34.43,
-  "rabbia": 4.3612,
-  "tristezza": 2.3721,
+  "gioia": 53.3998,
+  "rabbia": 5.9484,
+  "tristezza": 2.9926,
   "paura": 0.873,
-  "sorpresa": 11.7793,
+  "sorpresa": 14.5934,
   "disgusto": 0.6631,
-  "neutro": 91.8253
+  "neutro": 141.9263
  },
  "ore": [
   {
@@ -105,13 +110,13 @@
    "neutro": 32
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 26,
+   "rabbia": 6,
+   "tristezza": 1,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 6,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 56
   },
   {
    "gioia": 0,
@@ -259,32 +264,39 @@
   }
  ],
  "sfumature": {
-  "admiration": 17,
-  "neutral": 132,
-  "curiosity": 14,
-  "amusement": 3,
+  "admiration": 29,
+  "neutral": 198,
+  "curiosity": 19,
+  "amusement": 5,
   "sadness": 3,
-  "annoyance": 10,
-  "approval": 20,
+  "annoyance": 15,
+  "approval": 27,
   "anger": 2,
-  "joy": 4,
-  "excitement": 4,
+  "joy": 6,
+  "excitement": 8,
   "desire": 1,
-  "optimism": 6,
+  "optimism": 8,
   "realization": 5,
-  "love": 7,
-  "confusion": 9,
-  "caring": 4,
+  "love": 9,
+  "confusion": 12,
+  "caring": 7,
   "surprise": 1,
-  "disapproval": 8,
+  "disapproval": 9,
   "disappointment": 5,
   "grief": 1,
   "disgust": 1,
-  "gratitude": 3,
-  "remorse": 1,
+  "gratitude": 5,
+  "remorse": 2,
   "fear": 1
  },
  "parole": {
+  "more": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 5,
+    "gioia": 2
+   }
+  },
   "#bbwart": {
    "post": 6,
    "emozioni": {
@@ -320,11 +332,11 @@
     "sorpresa": 1
    }
   },
-  "more": {
+  "buongiorno": {
    "post": 6,
    "emozioni": {
-    "neutro": 4,
-    "gioia": 2
+    "gioia": 4,
+    "neutro": 2
    }
   }
  }
