@@ -14,26 +14,31 @@
    "inizio": "2026-12-13T02:05:10.427Z",
    "fine": "2026-12-13T02:25:11.655Z",
    "post": 26
+  },
+  {
+   "inizio": "2026-12-13T05:16:59.636Z",
+   "fine": "2026-12-13T05:37:00.575Z",
+   "post": 52
   }
  ],
- "post": 161,
+ "post": 213,
  "emozioni": {
-  "gioia": 43,
-  "rabbia": 9,
-  "tristezza": 3,
-  "paura": 0,
-  "sorpresa": 20,
+  "gioia": 54,
+  "rabbia": 10,
+  "tristezza": 5,
+  "paura": 1,
+  "sorpresa": 25,
   "disgusto": 1,
-  "neutro": 85
+  "neutro": 117
  },
  "intensita": {
-  "gioia": 27.251,
-  "rabbia": 3.834,
-  "tristezza": 1.4206,
-  "paura": 0,
-  "sorpresa": 8.9073,
+  "gioia": 34.43,
+  "rabbia": 4.3612,
+  "tristezza": 2.3721,
+  "paura": 0.873,
+  "sorpresa": 11.7793,
   "disgusto": 0.6631,
-  "neutro": 67.7297
+  "neutro": 91.8253
  },
  "ore": [
   {
@@ -91,13 +96,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
+   "gioia": 11,
+   "rabbia": 1,
+   "tristezza": 2,
+   "paura": 1,
+   "sorpresa": 5,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 32
   },
   {
    "gioia": 0,
@@ -254,28 +259,30 @@
   }
  ],
  "sfumature": {
-  "admiration": 15,
-  "neutral": 98,
-  "curiosity": 12,
+  "admiration": 17,
+  "neutral": 132,
+  "curiosity": 14,
   "amusement": 3,
   "sadness": 3,
-  "annoyance": 8,
-  "approval": 15,
+  "annoyance": 10,
+  "approval": 20,
   "anger": 2,
   "joy": 4,
-  "excitement": 3,
+  "excitement": 4,
   "desire": 1,
-  "optimism": 3,
-  "realization": 3,
-  "love": 6,
-  "confusion": 7,
-  "caring": 2,
+  "optimism": 6,
+  "realization": 5,
+  "love": 7,
+  "confusion": 9,
+  "caring": 4,
   "surprise": 1,
-  "disapproval": 7,
-  "disappointment": 2,
+  "disapproval": 8,
+  "disappointment": 5,
   "grief": 1,
   "disgust": 1,
-  "gratitude": 2
+  "gratitude": 3,
+  "remorse": 1,
+  "fear": 1
  },
  "parole": {
   "#bbwart": {
@@ -314,10 +321,10 @@
    }
   },
   "more": {
-   "post": 5,
+   "post": 6,
    "emozioni": {
     "neutro": 4,
-    "gioia": 1
+    "gioia": 2
    }
   }
  }
