@@ -19,26 +19,31 @@
    "inizio": "2026-12-14T04:28:07.275Z",
    "fine": "2026-12-14T04:48:07.443Z",
    "post": 42
+  },
+  {
+   "inizio": "2026-12-14T06:29:15.519Z",
+   "fine": "2026-12-14T06:49:16.064Z",
+   "post": 150
   }
  ],
- "post": 124,
+ "post": 274,
  "emozioni": {
-  "gioia": 22,
-  "rabbia": 10,
-  "tristezza": 2,
-  "paura": 1,
-  "sorpresa": 19,
+  "gioia": 64,
+  "rabbia": 21,
+  "tristezza": 5,
+  "paura": 3,
+  "sorpresa": 31,
   "disgusto": 1,
-  "neutro": 69
+  "neutro": 149
  },
  "intensita": {
-  "gioia": 13.7457,
-  "rabbia": 3.34,
-  "tristezza": 1.3964,
-  "paura": 0.6434,
-  "sorpresa": 10.2214,
+  "gioia": 38.7046,
+  "rabbia": 7.2155,
+  "tristezza": 2.179,
+  "paura": 1.2509,
+  "sorpresa": 17.3421,
   "disgusto": 0.8774,
-  "neutro": 60.0269
+  "neutro": 122.5453
  },
  "ore": [
   {
@@ -105,13 +110,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
+   "gioia": 42,
+   "rabbia": 11,
+   "tristezza": 3,
+   "paura": 2,
+   "sorpresa": 12,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 80
   },
   {
    "gioia": 0,
@@ -259,35 +264,74 @@
   }
  ],
  "sfumature": {
-  "neutral": 91,
-  "admiration": 3,
-  "annoyance": 7,
-  "curiosity": 13,
-  "confusion": 8,
-  "disapproval": 2,
-  "approval": 11,
-  "love": 4,
-  "gratitude": 3,
-  "disappointment": 1,
+  "neutral": 190,
+  "admiration": 15,
+  "annoyance": 18,
+  "curiosity": 20,
+  "confusion": 14,
+  "disapproval": 6,
+  "approval": 23,
+  "love": 8,
+  "gratitude": 7,
+  "disappointment": 4,
   "amusement": 1,
-  "realization": 6,
-  "surprise": 1,
+  "realization": 8,
+  "surprise": 2,
   "optimism": 1,
-  "anger": 2,
-  "caring": 2,
+  "anger": 4,
+  "caring": 4,
   "disgust": 1,
   "nervousness": 1,
   "desire": 1,
   "grief": 1,
-  "sadness": 2
+  "sadness": 2,
+  "fear": 2,
+  "excitement": 8,
+  "joy": 5,
+  "remorse": 1
  },
  "parole": {
+  "buongiorno": {
+   "post": 12,
+   "emozioni": {
+    "neutro": 9,
+    "gioia": 3
+   }
+  },
+  "settimana": {
+   "post": 8,
+   "emozioni": {
+    "gioia": 4,
+    "neutro": 3,
+    "tristezza": 1
+   }
+  },
+  "youtu": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
   "would": {
    "post": 5,
    "emozioni": {
     "gioia": 1,
     "rabbia": 1,
     "sorpresa": 3
+   }
+  },
+  "inizio": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 2,
+    "gioia": 3
+   }
+  },
+  "lunedì": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 2,
+    "gioia": 3
    }
   }
  }
