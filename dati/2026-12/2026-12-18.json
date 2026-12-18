@@ -34,26 +34,31 @@
    "inizio": "2026-12-18T20:33:25.501Z",
    "fine": "2026-12-18T20:53:26.201Z",
    "post": 191
+  },
+  {
+   "inizio": "2026-12-18T22:47:20.350Z",
+   "fine": "2026-12-18T23:07:20.706Z",
+   "post": 97
   }
  ],
- "post": 883,
+ "post": 980,
  "emozioni": {
-  "gioia": 215,
-  "rabbia": 73,
-  "tristezza": 24,
+  "gioia": 254,
+  "rabbia": 76,
+  "tristezza": 26,
   "paura": 8,
-  "sorpresa": 79,
+  "sorpresa": 87,
   "disgusto": 1,
-  "neutro": 483
+  "neutro": 528
  },
  "intensita": {
-  "gioia": 130.861,
-  "rabbia": 28.7766,
-  "tristezza": 14.6727,
+  "gioia": 151.4164,
+  "rabbia": 29.6742,
+  "tristezza": 15.4053,
   "paura": 4.1964,
-  "sorpresa": 39.2927,
+  "sorpresa": 43.8726,
   "disgusto": 0.8656,
-  "neutro": 390.5365
+  "neutro": 426.3745
  },
  "ore": [
   {
@@ -264,43 +269,44 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 39,
+   "rabbia": 3,
+   "tristezza": 2,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 8,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 45
   }
  ],
  "sfumature": {
-  "neutral": 604,
-  "disapproval": 37,
-  "gratitude": 21,
-  "optimism": 12,
-  "realization": 14,
-  "approval": 84,
-  "annoyance": 53,
-  "excitement": 26,
-  "caring": 12,
+  "neutral": 676,
+  "disapproval": 40,
+  "gratitude": 22,
+  "optimism": 15,
+  "realization": 19,
+  "approval": 105,
+  "annoyance": 56,
+  "excitement": 28,
+  "caring": 14,
   "disgust": 1,
-  "curiosity": 52,
-  "admiration": 46,
-  "love": 24,
-  "confusion": 40,
-  "disappointment": 11,
+  "curiosity": 55,
+  "admiration": 54,
+  "love": 27,
+  "confusion": 44,
+  "disappointment": 13,
   "surprise": 5,
   "embarrassment": 3,
-  "joy": 13,
+  "joy": 15,
   "fear": 9,
   "anger": 10,
-  "desire": 18,
+  "desire": 20,
   "sadness": 15,
-  "amusement": 13,
+  "amusement": 14,
   "remorse": 5,
-  "grief": 3,
+  "grief": 4,
   "relief": 1,
-  "nervousness": 1
+  "nervousness": 1,
+  "pride": 1
  },
  "parole": {
   "natale": {
@@ -314,21 +320,31 @@
    }
   },
   "anni": {
-   "post": 17,
+   "post": 20,
    "emozioni": {
-    "gioia": 2,
-    "neutro": 11,
+    "gioia": 3,
+    "neutro": 12,
     "sorpresa": 2,
-    "tristezza": 1,
+    "tristezza": 2,
     "rabbia": 1
    }
   },
   "dell": {
-   "post": 16,
+   "post": 18,
    "emozioni": {
     "neutro": 14,
     "rabbia": 1,
-    "tristezza": 1
+    "tristezza": 2,
+    "gioia": 1
+   }
+  },
+  "like": {
+   "post": 18,
+   "emozioni": {
+    "gioia": 10,
+    "rabbia": 1,
+    "sorpresa": 3,
+    "neutro": 4
    }
   },
   "italia": {
@@ -339,21 +355,20 @@
     "tristezza": 1
    }
   },
-  "like": {
+  "parte": {
    "post": 14,
    "emozioni": {
-    "gioia": 7,
-    "rabbia": 1,
-    "sorpresa": 3,
-    "neutro": 3
+    "neutro": 8,
+    "sorpresa": 4,
+    "gioia": 2
    }
   },
-  "parte": {
-   "post": 12,
+  "help": {
+   "post": 14,
    "emozioni": {
-    "neutro": 7,
-    "sorpresa": 4,
-    "gioia": 1
+    "gioia": 6,
+    "tristezza": 1,
+    "neutro": 7
    }
   },
   "wanna": {
@@ -364,12 +379,46 @@
     "rabbia": 2
    }
   },
+  "bsky": {
+   "post": 12,
+   "emozioni": {
+    "gioia": 4,
+    "neutro": 7,
+    "sorpresa": 1
+   }
+  },
+  "profile": {
+   "post": 12,
+   "emozioni": {
+    "gioia": 4,
+    "neutro": 7,
+    "sorpresa": 1
+   }
+  },
   "time": {
    "post": 11,
    "emozioni": {
     "gioia": 2,
     "neutro": 8,
     "tristezza": 1
+   }
+  },
+  "ucraina": {
+   "post": 11,
+   "emozioni": {
+    "gioia": 3,
+    "neutro": 5,
+    "rabbia": 2,
+    "tristezza": 1
+   }
+  },
+  "have": {
+   "post": 11,
+   "emozioni": {
+    "gioia": 7,
+    "rabbia": 1,
+    "sorpresa": 1,
+    "neutro": 2
    }
   },
   "youtube": {
@@ -379,37 +428,11 @@
     "neutro": 8
    }
   },
-  "bsky": {
+  "youtu": {
    "post": 10,
    "emozioni": {
-    "gioia": 2,
     "neutro": 7,
-    "sorpresa": 1
-   }
-  },
-  "profile": {
-   "post": 10,
-   "emozioni": {
-    "gioia": 2,
-    "neutro": 7,
-    "sorpresa": 1
-   }
-  },
-  "help": {
-   "post": 10,
-   "emozioni": {
-    "gioia": 2,
-    "tristezza": 1,
-    "neutro": 7
-   }
-  },
-  "ucraina": {
-   "post": 9,
-   "emozioni": {
-    "gioia": 1,
-    "neutro": 5,
-    "rabbia": 2,
-    "tristezza": 1
+    "sorpresa": 3
    }
   },
   "#photography": {
@@ -418,11 +441,13 @@
     "neutro": 9
    }
   },
-  "youtu": {
-   "post": 8,
+  "they": {
+   "post": 9,
    "emozioni": {
-    "neutro": 5,
-    "sorpresa": 3
+    "gioia": 2,
+    "sorpresa": 2,
+    "neutro": 4,
+    "rabbia": 1
    }
   },
   "child": {
@@ -432,28 +457,10 @@
    }
   },
   "senza": {
-   "post": 7,
+   "post": 8,
    "emozioni": {
-    "neutro": 6,
+    "neutro": 7,
     "sorpresa": 1
-   }
-  },
-  "have": {
-   "post": 7,
-   "emozioni": {
-    "gioia": 3,
-    "rabbia": 1,
-    "sorpresa": 1,
-    "neutro": 2
-   }
-  },
-  "they": {
-   "post": 7,
-   "emozioni": {
-    "gioia": 2,
-    "sorpresa": 1,
-    "neutro": 3,
-    "rabbia": 1
    }
   },
   "omar": {
