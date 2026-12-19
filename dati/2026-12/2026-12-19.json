@@ -9,26 +9,31 @@
    "inizio": "2026-12-18T22:47:20.350Z",
    "fine": "2026-12-18T23:07:20.706Z",
    "post": 41
+  },
+  {
+   "inizio": "2026-12-19T01:22:43.403Z",
+   "fine": "2026-12-19T01:42:43.510Z",
+   "post": 37
   }
  ],
- "post": 41,
+ "post": 78,
  "emozioni": {
-  "gioia": 14,
+  "gioia": 26,
   "rabbia": 2,
-  "tristezza": 2,
+  "tristezza": 3,
   "paura": 0,
-  "sorpresa": 2,
+  "sorpresa": 8,
   "disgusto": 0,
-  "neutro": 21
+  "neutro": 39
  },
  "intensita": {
-  "gioia": 7.767,
+  "gioia": 16.1218,
   "rabbia": 0.7582,
-  "tristezza": 0.7557,
+  "tristezza": 1.4394,
   "paura": 0,
-  "sorpresa": 1.0271,
+  "sorpresa": 4.4586,
   "disgusto": 0,
-  "neutro": 16.2443
+  "neutro": 30.6954
  },
  "ore": [
   {
@@ -50,13 +55,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
+   "gioia": 12,
    "rabbia": 0,
-   "tristezza": 0,
+   "tristezza": 1,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 6,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 18
   },
   {
    "gioia": 0,
@@ -249,21 +254,25 @@
   }
  ],
  "sfumature": {
-  "neutral": 26,
-  "admiration": 3,
-  "excitement": 1,
-  "annoyance": 2,
-  "disappointment": 2,
-  "sadness": 1,
+  "neutral": 49,
+  "admiration": 5,
+  "excitement": 2,
+  "annoyance": 3,
+  "disappointment": 3,
+  "sadness": 2,
   "fear": 1,
   "disapproval": 2,
-  "love": 2,
-  "approval": 7,
-  "confusion": 1,
+  "love": 5,
+  "approval": 9,
+  "confusion": 2,
   "desire": 1,
-  "realization": 1,
+  "realization": 2,
   "optimism": 2,
-  "amusement": 1
+  "amusement": 3,
+  "curiosity": 5,
+  "gratitude": 2,
+  "grief": 1,
+  "joy": 1
  },
  "parole": {}
 }
