@@ -19,26 +19,31 @@
    "inizio": "2026-12-19T13:12:44.665Z",
    "fine": "2026-12-19T13:32:44.763Z",
    "post": 290
+  },
+  {
+   "inizio": "2026-12-19T15:30:12.789Z",
+   "fine": "2026-12-19T15:50:12.920Z",
+   "post": 196
   }
  ],
- "post": 368,
+ "post": 564,
  "emozioni": {
-  "gioia": 93,
-  "rabbia": 24,
+  "gioia": 148,
+  "rabbia": 42,
   "tristezza": 15,
-  "paura": 2,
-  "sorpresa": 32,
-  "disgusto": 0,
-  "neutro": 202
+  "paura": 3,
+  "sorpresa": 51,
+  "disgusto": 1,
+  "neutro": 304
  },
  "intensita": {
-  "gioia": 54.6769,
-  "rabbia": 9.2711,
+  "gioia": 90.9583,
+  "rabbia": 17.5723,
   "tristezza": 6.6467,
-  "paura": 1.382,
-  "sorpresa": 15.7116,
-  "disgusto": 0,
-  "neutro": 169.1937
+  "paura": 1.7637,
+  "sorpresa": 25.4428,
+  "disgusto": 0.7298,
+  "neutro": 251.4349
  },
  "ore": [
   {
@@ -186,13 +191,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
+   "gioia": 55,
+   "rabbia": 18,
    "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
-   "disgusto": 0,
-   "neutro": 0
+   "paura": 1,
+   "sorpresa": 19,
+   "disgusto": 1,
+   "neutro": 102
   },
   {
    "gioia": 0,
@@ -259,30 +264,31 @@
   }
  ],
  "sfumature": {
-  "neutral": 260,
-  "admiration": 21,
-  "excitement": 7,
-  "annoyance": 13,
-  "disappointment": 12,
+  "neutral": 399,
+  "admiration": 31,
+  "excitement": 13,
+  "annoyance": 25,
+  "disappointment": 14,
   "sadness": 7,
-  "fear": 3,
-  "disapproval": 13,
-  "love": 9,
-  "approval": 43,
-  "confusion": 12,
-  "desire": 6,
-  "realization": 14,
-  "optimism": 5,
-  "amusement": 6,
-  "curiosity": 13,
-  "gratitude": 10,
+  "fear": 4,
+  "disapproval": 21,
+  "love": 14,
+  "approval": 64,
+  "confusion": 14,
+  "desire": 7,
+  "realization": 24,
+  "optimism": 10,
+  "amusement": 7,
+  "curiosity": 25,
+  "gratitude": 22,
   "grief": 1,
-  "joy": 3,
+  "joy": 7,
   "embarrassment": 2,
-  "anger": 4,
+  "anger": 7,
   "caring": 2,
-  "surprise": 2,
-  "remorse": 1
+  "surprise": 3,
+  "remorse": 1,
+  "disgust": 1
  },
  "parole": {
   "blogspot": {
@@ -307,10 +313,26 @@
    }
   },
   "film": {
-   "post": 41,
+   "post": 42,
    "emozioni": {
-    "gioia": 2,
+    "gioia": 3,
     "neutro": 39
+   }
+  },
+  "dell": {
+   "post": 15,
+   "emozioni": {
+    "neutro": 12,
+    "sorpresa": 1,
+    "gioia": 2
+   }
+  },
+  "anni": {
+   "post": 12,
+   "emozioni": {
+    "sorpresa": 1,
+    "neutro": 10,
+    "tristezza": 1
    }
   },
   "media": {
@@ -333,12 +355,23 @@
     "neutro": 10
    }
   },
-  "anni": {
-   "post": 9,
+  "parte": {
+   "post": 10,
    "emozioni": {
+    "gioia": 4,
+    "neutro": 4,
     "sorpresa": 1,
-    "neutro": 7,
-    "tristezza": 1
+    "rabbia": 1
+   }
+  },
+  "comunque": {
+   "post": 10,
+   "emozioni": {
+    "gioia": 3,
+    "tristezza": 1,
+    "neutro": 4,
+    "rabbia": 1,
+    "sorpresa": 1
    }
   },
   "inizio": {
@@ -411,22 +444,13 @@
     "neutro": 7
    }
   },
-  "parte": {
-   "post": 6,
+  "natale": {
+   "post": 7,
    "emozioni": {
-    "gioia": 3,
-    "neutro": 1,
+    "neutro": 4,
     "sorpresa": 1,
-    "rabbia": 1
-   }
-  },
-  "comunque": {
-   "post": 6,
-   "emozioni": {
-    "gioia": 3,
     "tristezza": 1,
-    "neutro": 1,
-    "rabbia": 1
+    "gioia": 1
    }
   },
   "soundtrack": {
@@ -473,19 +497,33 @@
    }
   },
   "more": {
-   "post": 5,
+   "post": 6,
    "emozioni": {
-    "neutro": 3,
+    "neutro": 4,
     "gioia": 2
    }
   },
   "persone": {
-   "post": 5,
+   "post": 6,
    "emozioni": {
     "tristezza": 1,
-    "sorpresa": 1,
+    "sorpresa": 2,
     "neutro": 2,
     "gioia": 1
+   }
+  },
+  "post": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 5,
+    "rabbia": 1
+   }
+  },
+  "guerra": {
+   "post": 6,
+   "emozioni": {
+    "sorpresa": 1,
+    "neutro": 5
    }
   },
   "best": {
@@ -493,20 +531,6 @@
    "emozioni": {
     "gioia": 3,
     "neutro": 2
-   }
-  },
-  "post": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 5
-   }
-  },
-  "natale": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 3,
-    "sorpresa": 1,
-    "tristezza": 1
    }
   },
   "gram": {
@@ -535,18 +559,6 @@
    }
   },
   "#avengers": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 5
-   }
-  },
-  "dell": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 5
-   }
-  },
-  "#katnisseverdeen": {
    "post": 5,
    "emozioni": {
     "neutro": 5
