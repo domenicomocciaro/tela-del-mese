@@ -14,26 +14,31 @@
    "inizio": "2026-12-19T01:22:43.403Z",
    "fine": "2026-12-19T01:42:43.510Z",
    "post": 37
+  },
+  {
+   "inizio": "2026-12-19T13:12:44.665Z",
+   "fine": "2026-12-19T13:32:44.763Z",
+   "post": 290
   }
  ],
- "post": 78,
+ "post": 368,
  "emozioni": {
-  "gioia": 26,
-  "rabbia": 2,
-  "tristezza": 3,
-  "paura": 0,
-  "sorpresa": 8,
+  "gioia": 93,
+  "rabbia": 24,
+  "tristezza": 15,
+  "paura": 2,
+  "sorpresa": 32,
   "disgusto": 0,
-  "neutro": 39
+  "neutro": 202
  },
  "intensita": {
-  "gioia": 16.1218,
-  "rabbia": 0.7582,
-  "tristezza": 1.4394,
-  "paura": 0,
-  "sorpresa": 4.4586,
+  "gioia": 54.6769,
+  "rabbia": 9.2711,
+  "tristezza": 6.6467,
+  "paura": 1.382,
+  "sorpresa": 15.7116,
   "disgusto": 0,
-  "neutro": 30.6954
+  "neutro": 169.1937
  },
  "ore": [
   {
@@ -163,13 +168,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
-   "paura": 0,
-   "sorpresa": 0,
+   "gioia": 67,
+   "rabbia": 22,
+   "tristezza": 12,
+   "paura": 2,
+   "sorpresa": 24,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 163
   },
   {
    "gioia": 0,
@@ -254,25 +259,298 @@
   }
  ],
  "sfumature": {
-  "neutral": 49,
-  "admiration": 5,
-  "excitement": 2,
-  "annoyance": 3,
-  "disappointment": 3,
-  "sadness": 2,
-  "fear": 1,
-  "disapproval": 2,
-  "love": 5,
-  "approval": 9,
-  "confusion": 2,
-  "desire": 1,
-  "realization": 2,
-  "optimism": 2,
-  "amusement": 3,
-  "curiosity": 5,
-  "gratitude": 2,
+  "neutral": 260,
+  "admiration": 21,
+  "excitement": 7,
+  "annoyance": 13,
+  "disappointment": 12,
+  "sadness": 7,
+  "fear": 3,
+  "disapproval": 13,
+  "love": 9,
+  "approval": 43,
+  "confusion": 12,
+  "desire": 6,
+  "realization": 14,
+  "optimism": 5,
+  "amusement": 6,
+  "curiosity": 13,
+  "gratitude": 10,
   "grief": 1,
-  "joy": 1
+  "joy": 3,
+  "embarrassment": 2,
+  "anger": 4,
+  "caring": 2,
+  "surprise": 2,
+  "remorse": 1
  },
- "parole": {}
+ "parole": {
+  "blogspot": {
+   "post": 47,
+   "emozioni": {
+    "neutro": 45,
+    "gioia": 2
+   }
+  },
+  "hollywoodciak": {
+   "post": 45,
+   "emozioni": {
+    "neutro": 43,
+    "gioia": 2
+   }
+  },
+  "#hollywoodciak": {
+   "post": 44,
+   "emozioni": {
+    "neutro": 42,
+    "gioia": 2
+   }
+  },
+  "film": {
+   "post": 41,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 39
+   }
+  },
+  "media": {
+   "post": 10,
+   "emozioni": {
+    "neutro": 8,
+    "gioia": 2
+   }
+  },
+  "#grammys": {
+   "post": 10,
+   "emozioni": {
+    "neutro": 9,
+    "gioia": 1
+   }
+  },
+  "#family": {
+   "post": 10,
+   "emozioni": {
+    "neutro": 10
+   }
+  },
+  "anni": {
+   "post": 9,
+   "emozioni": {
+    "sorpresa": 1,
+    "neutro": 7,
+    "tristezza": 1
+   }
+  },
+  "inizio": {
+   "post": 8,
+   "emozioni": {
+    "gioia": 1,
+    "neutro": 7
+   }
+  },
+  "visual": {
+   "post": 8,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 6
+   }
+  },
+  "#sequel": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 8
+   }
+  },
+  "#love": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 8
+   }
+  },
+  "#oscars": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 8
+   }
+  },
+  "#comics": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 8
+   }
+  },
+  "#christmas": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 8
+   }
+  },
+  "governo": {
+   "post": 7,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 4,
+    "sorpresa": 1
+   }
+  },
+  "song": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 7
+   }
+  },
+  "#merrychristmas": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 7
+   }
+  },
+  "#holidays": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 7
+   }
+  },
+  "parte": {
+   "post": 6,
+   "emozioni": {
+    "gioia": 3,
+    "neutro": 1,
+    "sorpresa": 1,
+    "rabbia": 1
+   }
+  },
+  "comunque": {
+   "post": 6,
+   "emozioni": {
+    "gioia": 3,
+    "tristezza": 1,
+    "neutro": 1,
+    "rabbia": 1
+   }
+  },
+  "soundtrack": {
+   "post": 6,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 4
+   }
+  },
+  "#robertdowneyjr": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "#chrisevans": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "#markruffalo": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "#chrishemsworth": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "#scarlettjohansson": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "#michaelcaine": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "more": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 3,
+    "gioia": 2
+   }
+  },
+  "persone": {
+   "post": 5,
+   "emozioni": {
+    "tristezza": 1,
+    "sorpresa": 1,
+    "neutro": 2,
+    "gioia": 1
+   }
+  },
+  "best": {
+   "post": 5,
+   "emozioni": {
+    "gioia": 3,
+    "neutro": 2
+   }
+  },
+  "post": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "natale": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 3,
+    "sorpresa": 1,
+    "tristezza": 1
+   }
+  },
+  "gram": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 1
+   }
+  },
+  "written": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "#stanleytucci": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "#christophernolan": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "#avengers": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "dell": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "#katnisseverdeen": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  }
+ }
 }
