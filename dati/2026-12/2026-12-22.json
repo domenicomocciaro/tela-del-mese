@@ -39,9 +39,14 @@
    "inizio": "2026-12-22T21:29:37.654Z",
    "fine": "2026-12-22T21:49:37.701Z",
    "post": 163
+  },
+  {
+   "inizio": "2026-12-24T19:34:57.503Z",
+   "fine": "2026-12-24T19:54:57.712Z",
+   "post": 1
   }
  ],
- "post": 1020,
+ "post": 1021,
  "emozioni": {
   "gioia": 274,
   "rabbia": 81,
@@ -49,7 +54,7 @@
   "paura": 7,
   "sorpresa": 103,
   "disgusto": 1,
-  "neutro": 522
+  "neutro": 523
  },
  "intensita": {
   "gioia": 168.3534,
@@ -58,7 +63,7 @@
   "paura": 5.0373,
   "sorpresa": 54.7743,
   "disgusto": 0.5736,
-  "neutro": 407.3876
+  "neutro": 408.3087
  },
  "ore": [
   {
@@ -68,7 +73,7 @@
    "paura": 0,
    "sorpresa": 11,
    "disgusto": 0,
-   "neutro": 63
+   "neutro": 64
   },
   {
    "gioia": 0,
@@ -279,7 +284,7 @@
   }
  ],
  "sfumature": {
-  "neutral": 669,
+  "neutral": 670,
   "confusion": 40,
   "amusement": 18,
   "admiration": 90,
