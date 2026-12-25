@@ -1,0 +1,331 @@
+{
+ "formato": "tela/dati-giorno",
+ "versione": 1,
+ "giorno": "2026-12-26",
+ "fonte": "Bluesky, post pubblici con lingua italiana",
+ "modello": "Horizon-Labs/multilingual-emotions-small",
+ "finestre": [
+  {
+   "inizio": "2026-12-25T23:26:42.379Z",
+   "fine": "2026-12-25T23:46:43.293Z",
+   "post": 93
+  }
+ ],
+ "post": 93,
+ "emozioni": {
+  "gioia": 27,
+  "rabbia": 5,
+  "tristezza": 3,
+  "paura": 0,
+  "sorpresa": 3,
+  "disgusto": 1,
+  "neutro": 54
+ },
+ "intensita": {
+  "gioia": 17.5493,
+  "rabbia": 1.9096,
+  "tristezza": 1.2497,
+  "paura": 0,
+  "sorpresa": 1.4402,
+  "disgusto": 0.4311,
+  "neutro": 43.1182
+ },
+ "ore": [
+  {
+   "gioia": 27,
+   "rabbia": 5,
+   "tristezza": 3,
+   "paura": 0,
+   "sorpresa": 3,
+   "disgusto": 1,
+   "neutro": 54
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  },
+  {
+   "gioia": 0,
+   "rabbia": 0,
+   "tristezza": 0,
+   "paura": 0,
+   "sorpresa": 0,
+   "disgusto": 0,
+   "neutro": 0
+  }
+ ],
+ "sfumature": {
+  "neutral": 60,
+  "admiration": 12,
+  "disappointment": 2,
+  "annoyance": 4,
+  "disgust": 1,
+  "fear": 1,
+  "approval": 10,
+  "sadness": 1,
+  "curiosity": 2,
+  "love": 2,
+  "optimism": 2,
+  "desire": 1,
+  "realization": 3,
+  "caring": 2,
+  "excitement": 4,
+  "disapproval": 2,
+  "joy": 4,
+  "gratitude": 1,
+  "embarrassment": 1
+ },
+ "parole": {
+  "christmas": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 5,
+    "gioia": 3
+   }
+  },
+  "natale": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 4
+   }
+  },
+  "fonte": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 6
+   }
+  },
+  "post": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 3,
+    "sorpresa": 1,
+    "gioia": 1
+   }
+  },
+  "they": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 3,
+    "gioia": 1,
+    "rabbia": 1
+   }
+  },
+  "prima": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 5
+   }
+  },
+  "merry": {
+   "post": 5,
+   "emozioni": {
+    "gioia": 3,
+    "neutro": 2
+   }
+  },
+  "film": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 2,
+    "gioia": 2,
+    "tristezza": 1
+   }
+  }
+ }
+}
