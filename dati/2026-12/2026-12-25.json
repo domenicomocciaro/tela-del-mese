@@ -9,26 +9,31 @@
    "inizio": "2026-12-24T23:28:06.091Z",
    "fine": "2026-12-24T23:48:07.997Z",
    "post": 128
+  },
+  {
+   "inizio": "2026-12-25T02:38:11.401Z",
+   "fine": "2026-12-25T02:58:12.401Z",
+   "post": 22
   }
  ],
- "post": 128,
+ "post": 150,
  "emozioni": {
-  "gioia": 61,
+  "gioia": 68,
   "rabbia": 3,
-  "tristezza": 4,
+  "tristezza": 7,
   "paura": 0,
-  "sorpresa": 4,
+  "sorpresa": 6,
   "disgusto": 0,
-  "neutro": 56
+  "neutro": 66
  },
  "intensita": {
-  "gioia": 34.465,
+  "gioia": 38.8169,
   "rabbia": 1.0118,
-  "tristezza": 1.4346,
+  "tristezza": 3.2029,
   "paura": 0,
-  "sorpresa": 2.2056,
+  "sorpresa": 3.4116,
   "disgusto": 0,
-  "neutro": 44.8664
+  "neutro": 54.2284
  },
  "ore": [
   {
@@ -59,13 +64,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
+   "gioia": 7,
    "rabbia": 0,
-   "tristezza": 0,
+   "tristezza": 3,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 2,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 10
   },
   {
    "gioia": 0,
@@ -249,33 +254,34 @@
   }
  ],
  "sfumature": {
-  "neutral": 66,
+  "neutral": 80,
   "optimism": 6,
-  "excitement": 28,
-  "gratitude": 6,
-  "joy": 11,
+  "excitement": 30,
+  "gratitude": 8,
+  "joy": 12,
   "remorse": 1,
-  "approval": 10,
+  "approval": 11,
   "love": 7,
   "desire": 1,
   "disappointment": 2,
-  "confusion": 1,
+  "confusion": 3,
   "caring": 6,
-  "admiration": 8,
+  "admiration": 10,
   "disapproval": 2,
-  "realization": 2,
-  "curiosity": 2,
+  "realization": 3,
+  "curiosity": 4,
   "annoyance": 2,
-  "sadness": 1
+  "sadness": 4,
+  "amusement": 1
  },
  "parole": {
   "natale": {
-   "post": 22,
+   "post": 23,
    "emozioni": {
     "neutro": 6,
     "gioia": 14,
     "rabbia": 1,
-    "tristezza": 1
+    "tristezza": 2
    }
   },
   "buon": {
@@ -286,17 +292,17 @@
     "rabbia": 1
    }
   },
-  "merry": {
-   "post": 13,
+  "christmas": {
+   "post": 15,
    "emozioni": {
-    "gioia": 13
+    "gioia": 13,
+    "neutro": 2
    }
   },
-  "christmas": {
-   "post": 12,
+  "merry": {
+   "post": 14,
    "emozioni": {
-    "gioia": 11,
-    "neutro": 1
+    "gioia": 14
    }
   },
   "auguri": {
