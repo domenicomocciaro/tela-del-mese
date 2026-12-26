@@ -9,26 +9,31 @@
    "inizio": "2026-12-25T23:26:42.379Z",
    "fine": "2026-12-25T23:46:43.293Z",
    "post": 93
+  },
+  {
+   "inizio": "2026-12-26T02:23:04.456Z",
+   "fine": "2026-12-26T02:43:04.636Z",
+   "post": 36
   }
  ],
- "post": 93,
+ "post": 129,
  "emozioni": {
-  "gioia": 27,
-  "rabbia": 5,
+  "gioia": 40,
+  "rabbia": 6,
   "tristezza": 3,
   "paura": 0,
-  "sorpresa": 3,
+  "sorpresa": 6,
   "disgusto": 1,
-  "neutro": 54
+  "neutro": 73
  },
  "intensita": {
-  "gioia": 17.5493,
-  "rabbia": 1.9096,
+  "gioia": 25.7922,
+  "rabbia": 2.0771,
   "tristezza": 1.2497,
   "paura": 0,
-  "sorpresa": 1.4402,
+  "sorpresa": 2.7511,
   "disgusto": 0.4311,
-  "neutro": 43.1182
+  "neutro": 57.3809
  },
  "ore": [
   {
@@ -59,13 +64,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
+   "gioia": 13,
+   "rabbia": 1,
    "tristezza": 0,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 3,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 19
   },
   {
    "gioia": 0,
@@ -249,45 +254,103 @@
   }
  ],
  "sfumature": {
-  "neutral": 60,
-  "admiration": 12,
+  "neutral": 82,
+  "admiration": 17,
   "disappointment": 2,
-  "annoyance": 4,
+  "annoyance": 6,
   "disgust": 1,
   "fear": 1,
-  "approval": 10,
+  "approval": 15,
   "sadness": 1,
   "curiosity": 2,
-  "love": 2,
+  "love": 3,
   "optimism": 2,
   "desire": 1,
-  "realization": 3,
-  "caring": 2,
-  "excitement": 4,
+  "realization": 4,
+  "caring": 4,
+  "excitement": 6,
   "disapproval": 2,
-  "joy": 4,
-  "gratitude": 1,
-  "embarrassment": 1
+  "joy": 6,
+  "gratitude": 2,
+  "embarrassment": 1,
+  "surprise": 1,
+  "confusion": 1
  },
  "parole": {
   "christmas": {
-   "post": 8,
+   "post": 11,
    "emozioni": {
-    "neutro": 5,
-    "gioia": 3
+    "neutro": 6,
+    "gioia": 5
    }
   },
   "natale": {
+   "post": 11,
+   "emozioni": {
+    "neutro": 6,
+    "gioia": 5
+   }
+  },
+  "merry": {
    "post": 8,
    "emozioni": {
-    "neutro": 4,
-    "gioia": 4
+    "gioia": 5,
+    "neutro": 3
    }
   },
   "fonte": {
    "post": 6,
    "emozioni": {
     "neutro": 6
+   }
+  },
+  "#crossdressing": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
+   }
+  },
+  "#sissy": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
+   }
+  },
+  "#submissive": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
+   }
+  },
+  "#slut": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
+   }
+  },
+  "#whore": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
+   }
+  },
+  "#ragazzo": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
+   }
+  },
+  "gazzo": {
+   "post": 6,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2
    }
   },
   "post": {
@@ -312,19 +375,33 @@
     "neutro": 5
    }
   },
-  "merry": {
-   "post": 5,
-   "emozioni": {
-    "gioia": 3,
-    "neutro": 2
-   }
-  },
   "film": {
    "post": 5,
    "emozioni": {
     "neutro": 2,
     "gioia": 2,
     "tristezza": 1
+   }
+  },
+  "black": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 1
+   }
+  },
+  "pink": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 1
+   }
+  },
+  "personal": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 1
    }
   }
  }
