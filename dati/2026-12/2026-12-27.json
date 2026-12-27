@@ -34,26 +34,31 @@
    "inizio": "2026-12-27T20:41:53.725Z",
    "fine": "2026-12-27T21:01:55.031Z",
    "post": 186
+  },
+  {
+   "inizio": "2026-12-27T22:52:20.799Z",
+   "fine": "2026-12-27T23:12:20.826Z",
+   "post": 42
   }
  ],
- "post": 877,
+ "post": 919,
  "emozioni": {
-  "gioia": 222,
-  "rabbia": 47,
+  "gioia": 240,
+  "rabbia": 52,
   "tristezza": 31,
   "paura": 1,
-  "sorpresa": 89,
+  "sorpresa": 90,
   "disgusto": 0,
-  "neutro": 487
+  "neutro": 505
  },
  "intensita": {
-  "gioia": 149.8015,
-  "rabbia": 20.6377,
+  "gioia": 161.6655,
+  "rabbia": 23.0073,
   "tristezza": 17.2983,
   "paura": 0.4945,
-  "sorpresa": 41.8382,
+  "sorpresa": 42.1378,
   "disgusto": 0,
-  "neutro": 390.8455
+  "neutro": 404.6812
  },
  "ore": [
   {
@@ -264,40 +269,40 @@
    "neutro": 10
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
+   "gioia": 18,
+   "rabbia": 5,
    "tristezza": 0,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 1,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 18
   }
  ],
  "sfumature": {
-  "disapproval": 35,
-  "neutral": 579,
-  "annoyance": 30,
+  "disapproval": 38,
+  "neutral": 598,
+  "annoyance": 34,
   "confusion": 38,
-  "approval": 95,
-  "admiration": 66,
-  "joy": 24,
-  "curiosity": 49,
+  "approval": 100,
+  "admiration": 76,
+  "joy": 26,
+  "curiosity": 50,
   "gratitude": 23,
   "caring": 5,
-  "love": 25,
+  "love": 28,
   "embarrassment": 5,
-  "surprise": 12,
+  "surprise": 13,
   "realization": 16,
   "disappointment": 17,
-  "excitement": 18,
+  "excitement": 20,
   "optimism": 17,
   "amusement": 12,
-  "desire": 8,
+  "desire": 9,
   "sadness": 12,
   "remorse": 8,
   "grief": 4,
   "fear": 2,
-  "anger": 8
+  "anger": 9
  },
  "parole": {
   "#gay": {
@@ -368,11 +373,21 @@
     "sorpresa": 1
    }
   },
-  "about": {
-   "post": 12,
+  "have": {
+   "post": 14,
    "emozioni": {
     "tristezza": 1,
+    "rabbia": 1,
+    "neutro": 4,
     "gioia": 7,
+    "sorpresa": 1
+   }
+  },
+  "about": {
+   "post": 13,
+   "emozioni": {
+    "tristezza": 1,
+    "gioia": 8,
     "neutro": 4
    }
   },
@@ -384,20 +399,33 @@
     "rabbia": 1
    }
   },
-  "have": {
-   "post": 10,
-   "emozioni": {
-    "tristezza": 1,
-    "rabbia": 1,
-    "neutro": 3,
-    "gioia": 4,
-    "sorpresa": 1
-   }
-  },
   "ilfattoquotidiano": {
    "post": 10,
    "emozioni": {
     "neutro": 10
+   }
+  },
+  "what": {
+   "post": 10,
+   "emozioni": {
+    "sorpresa": 2,
+    "gioia": 5,
+    "neutro": 3
+   }
+  },
+  "news": {
+   "post": 10,
+   "emozioni": {
+    "neutro": 10
+   }
+  },
+  "dell": {
+   "post": 10,
+   "emozioni": {
+    "neutro": 6,
+    "gioia": 1,
+    "tristezza": 1,
+    "sorpresa": 2
    }
   },
   "lulu": {
@@ -407,27 +435,12 @@
     "neutro": 6
    }
   },
-  "what": {
+  "like": {
    "post": 9,
    "emozioni": {
-    "sorpresa": 2,
-    "gioia": 4,
-    "neutro": 3
-   }
-  },
-  "news": {
-   "post": 9,
-   "emozioni": {
-    "neutro": 9
-   }
-  },
-  "dell": {
-   "post": 9,
-   "emozioni": {
-    "neutro": 5,
-    "gioia": 1,
+    "gioia": 7,
     "tristezza": 1,
-    "sorpresa": 2
+    "neutro": 1
    }
   },
   "spotlight": {
@@ -435,14 +448,6 @@
    "emozioni": {
     "gioia": 3,
     "neutro": 5
-   }
-  },
-  "like": {
-   "post": 8,
-   "emozioni": {
-    "gioia": 6,
-    "tristezza": 1,
-    "neutro": 1
    }
   },
   "your": {
@@ -469,6 +474,37 @@
     "tristezza": 1
    }
   },
+  "think": {
+   "post": 7,
+   "emozioni": {
+    "sorpresa": 1,
+    "gioia": 5,
+    "neutro": 1
+   }
+  },
+  "bsky": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 6,
+    "gioia": 1
+   }
+  },
+  "they": {
+   "post": 7,
+   "emozioni": {
+    "neutro": 4,
+    "gioia": 2,
+    "rabbia": 1
+   }
+  },
+  "anni": {
+   "post": 7,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 4,
+    "sorpresa": 1
+   }
+  },
   "mail": {
    "post": 6,
    "emozioni": {
@@ -492,14 +528,6 @@
     "rabbia": 1
    }
   },
-  "think": {
-   "post": 6,
-   "emozioni": {
-    "sorpresa": 1,
-    "gioia": 4,
-    "neutro": 1
-   }
-  },
   "world": {
    "post": 6,
    "emozioni": {
@@ -521,28 +549,6 @@
     "tristezza": 1,
     "neutro": 2,
     "gioia": 1,
-    "sorpresa": 1
-   }
-  },
-  "bsky": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 4,
-    "gioia": 1
-   }
-  },
-  "they": {
-   "post": 5,
-   "emozioni": {
-    "neutro": 4,
-    "gioia": 1
-   }
-  },
-  "anni": {
-   "post": 5,
-   "emozioni": {
-    "gioia": 1,
-    "neutro": 3,
     "sorpresa": 1
    }
   }
