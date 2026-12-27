@@ -14,26 +14,31 @@
    "inizio": "2026-12-27T01:36:38.113Z",
    "fine": "2026-12-27T01:56:38.428Z",
    "post": 38
+  },
+  {
+   "inizio": "2026-12-27T14:29:22.764Z",
+   "fine": "2026-12-27T14:49:22.780Z",
+   "post": 161
   }
  ],
- "post": 99,
+ "post": 260,
  "emozioni": {
-  "gioia": 26,
-  "rabbia": 4,
-  "tristezza": 4,
+  "gioia": 63,
+  "rabbia": 11,
+  "tristezza": 11,
   "paura": 0,
-  "sorpresa": 11,
+  "sorpresa": 29,
   "disgusto": 0,
-  "neutro": 54
+  "neutro": 146
  },
  "intensita": {
-  "gioia": 15.2386,
-  "rabbia": 2.1894,
-  "tristezza": 2.7052,
+  "gioia": 39.8448,
+  "rabbia": 4.6842,
+  "tristezza": 6.3583,
   "paura": 0,
-  "sorpresa": 4.7572,
+  "sorpresa": 12.4258,
   "disgusto": 0,
-  "neutro": 45.4717
+  "neutro": 118.5991
  },
  "ore": [
   {
@@ -172,13 +177,13 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 37,
+   "rabbia": 7,
+   "tristezza": 7,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 18,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 92
   },
   {
    "gioia": 0,
@@ -254,23 +259,44 @@
   }
  ],
  "sfumature": {
-  "disapproval": 5,
-  "neutral": 66,
-  "annoyance": 2,
-  "confusion": 4,
-  "approval": 10,
-  "admiration": 10,
-  "joy": 2,
-  "curiosity": 6,
-  "gratitude": 3,
-  "caring": 1,
-  "love": 1,
+  "disapproval": 12,
+  "neutral": 178,
+  "annoyance": 8,
+  "confusion": 11,
+  "approval": 22,
+  "admiration": 23,
+  "joy": 7,
+  "curiosity": 17,
+  "gratitude": 5,
+  "caring": 2,
+  "love": 7,
   "embarrassment": 3,
-  "surprise": 2,
-  "realization": 2,
-  "disappointment": 2,
-  "excitement": 4,
-  "optimism": 1
+  "surprise": 4,
+  "realization": 4,
+  "disappointment": 6,
+  "excitement": 6,
+  "optimism": 6,
+  "amusement": 2,
+  "desire": 1,
+  "sadness": 3,
+  "remorse": 1,
+  "grief": 1,
+  "fear": 1
  },
- "parole": {}
+ "parole": {
+  "lulu": {
+   "post": 8,
+   "emozioni": {
+    "gioia": 3,
+    "neutro": 5
+   }
+  },
+  "spotlight": {
+   "post": 8,
+   "emozioni": {
+    "gioia": 3,
+    "neutro": 5
+   }
+  }
+ }
 }
