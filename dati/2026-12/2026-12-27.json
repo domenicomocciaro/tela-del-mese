@@ -19,26 +19,31 @@
    "inizio": "2026-12-27T14:29:22.764Z",
    "fine": "2026-12-27T14:49:22.780Z",
    "post": 161
+  },
+  {
+   "inizio": "2026-12-27T16:59:50.856Z",
+   "fine": "2026-12-27T17:19:51.190Z",
+   "post": 206
   }
  ],
- "post": 260,
+ "post": 466,
  "emozioni": {
-  "gioia": 63,
-  "rabbia": 11,
-  "tristezza": 11,
+  "gioia": 120,
+  "rabbia": 17,
+  "tristezza": 17,
   "paura": 0,
-  "sorpresa": 29,
+  "sorpresa": 45,
   "disgusto": 0,
-  "neutro": 146
+  "neutro": 267
  },
  "intensita": {
-  "gioia": 39.8448,
-  "rabbia": 4.6842,
-  "tristezza": 6.3583,
+  "gioia": 80.8547,
+  "rabbia": 6.1309,
+  "tristezza": 9.3956,
   "paura": 0,
-  "sorpresa": 12.4258,
+  "sorpresa": 19.8667,
   "disgusto": 0,
-  "neutro": 118.5991
+  "neutro": 214.2502
  },
  "ore": [
   {
@@ -195,22 +200,22 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
+   "gioia": 1,
    "rabbia": 0,
    "tristezza": 0,
    "paura": 0,
    "sorpresa": 0,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 3
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 56,
+   "rabbia": 6,
+   "tristezza": 6,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 16,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 118
   },
   {
    "gioia": 0,
@@ -259,29 +264,30 @@
   }
  ],
  "sfumature": {
-  "disapproval": 12,
-  "neutral": 178,
-  "annoyance": 8,
-  "confusion": 11,
-  "approval": 22,
-  "admiration": 23,
-  "joy": 7,
-  "curiosity": 17,
-  "gratitude": 5,
+  "disapproval": 15,
+  "neutral": 316,
+  "annoyance": 13,
+  "confusion": 21,
+  "approval": 50,
+  "admiration": 39,
+  "joy": 13,
+  "curiosity": 26,
+  "gratitude": 14,
   "caring": 2,
-  "love": 7,
+  "love": 10,
   "embarrassment": 3,
-  "surprise": 4,
-  "realization": 4,
-  "disappointment": 6,
-  "excitement": 6,
-  "optimism": 6,
-  "amusement": 2,
-  "desire": 1,
-  "sadness": 3,
+  "surprise": 7,
+  "realization": 8,
+  "disappointment": 10,
+  "excitement": 9,
+  "optimism": 12,
+  "amusement": 4,
+  "desire": 2,
+  "sadness": 6,
   "remorse": 1,
-  "grief": 1,
-  "fear": 1
+  "grief": 3,
+  "fear": 1,
+  "anger": 1
  },
  "parole": {
   "lulu": {
@@ -296,6 +302,27 @@
    "emozioni": {
     "gioia": 3,
     "neutro": 5
+   }
+  },
+  "thank": {
+   "post": 5,
+   "emozioni": {
+    "gioia": 5
+   }
+  },
+  "foto": {
+   "post": 5,
+   "emozioni": {
+    "sorpresa": 3,
+    "neutro": 2
+   }
+  },
+  "prima": {
+   "post": 5,
+   "emozioni": {
+    "gioia": 2,
+    "neutro": 1,
+    "rabbia": 2
    }
   }
  }
