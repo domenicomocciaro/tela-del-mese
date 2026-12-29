@@ -9,26 +9,31 @@
    "inizio": "2026-12-28T23:25:28.813Z",
    "fine": "2026-12-28T23:45:30.210Z",
    "post": 85
+  },
+  {
+   "inizio": "2026-12-29T00:38:26.209Z",
+   "fine": "2026-12-29T00:58:27.955Z",
+   "post": 63
   }
  ],
- "post": 85,
+ "post": 148,
  "emozioni": {
-  "gioia": 18,
-  "rabbia": 3,
-  "tristezza": 1,
+  "gioia": 37,
+  "rabbia": 8,
+  "tristezza": 2,
   "paura": 1,
-  "sorpresa": 8,
+  "sorpresa": 13,
   "disgusto": 0,
-  "neutro": 54
+  "neutro": 87
  },
  "intensita": {
-  "gioia": 11.8748,
-  "rabbia": 1.2423,
-  "tristezza": 0.3153,
+  "gioia": 23.0715,
+  "rabbia": 3.2957,
+  "tristezza": 0.6861,
   "paura": 0.5592,
-  "sorpresa": 4.4343,
+  "sorpresa": 6.9363,
   "disgusto": 0,
-  "neutro": 42.2673
+  "neutro": 69.6162
  },
  "ore": [
   {
@@ -41,13 +46,13 @@
    "neutro": 54
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 19,
+   "rabbia": 5,
+   "tristezza": 1,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 5,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 33
   },
   {
    "gioia": 0,
@@ -249,24 +254,54 @@
   }
  ],
  "sfumature": {
-  "neutral": 60,
-  "curiosity": 4,
-  "confusion": 4,
-  "approval": 5,
-  "annoyance": 3,
-  "admiration": 8,
+  "neutral": 106,
+  "curiosity": 7,
+  "confusion": 6,
+  "approval": 17,
+  "annoyance": 4,
+  "admiration": 13,
   "remorse": 1,
-  "joy": 1,
-  "excitement": 3,
+  "joy": 2,
+  "excitement": 5,
   "gratitude": 4,
-  "caring": 2,
-  "disapproval": 1,
-  "disappointment": 1,
-  "amusement": 2,
+  "caring": 3,
+  "disapproval": 6,
+  "disappointment": 2,
+  "amusement": 3,
   "fear": 1,
-  "realization": 2,
-  "optimism": 1,
-  "love": 1
+  "realization": 6,
+  "optimism": 2,
+  "love": 2
  },
- "parole": {}
+ "parole": {
+  "have": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 1,
+    "gioia": 3,
+    "rabbia": 1
+   }
+  },
+  "prestiti": {
+   "post": 5,
+   "emozioni": {
+    "sorpresa": 1,
+    "neutro": 4
+   }
+  },
+  "tasso": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "rabbia": 1
+   }
+  },
+  "recupero": {
+   "post": 5,
+   "emozioni": {
+    "neutro": 4,
+    "rabbia": 1
+   }
+  }
+ }
 }
