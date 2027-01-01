@@ -9,26 +9,31 @@
    "inizio": "2027-01-01T00:34:42.765Z",
    "fine": "2027-01-01T00:54:42.815Z",
    "post": 99
+  },
+  {
+   "inizio": "2027-01-01T02:47:18.062Z",
+   "fine": "2027-01-01T03:07:18.980Z",
+   "post": 58
   }
  ],
- "post": 99,
+ "post": 157,
  "emozioni": {
-  "gioia": 52,
-  "rabbia": 2,
-  "tristezza": 1,
+  "gioia": 72,
+  "rabbia": 7,
+  "tristezza": 2,
   "paura": 0,
-  "sorpresa": 5,
+  "sorpresa": 10,
   "disgusto": 0,
-  "neutro": 39
+  "neutro": 66
  },
  "intensita": {
-  "gioia": 32.8961,
-  "rabbia": 0.658,
-  "tristezza": 0.9869,
+  "gioia": 43.2705,
+  "rabbia": 2.7613,
+  "tristezza": 1.7385,
   "paura": 0,
-  "sorpresa": 2.3747,
+  "sorpresa": 4.7898,
   "disgusto": 0,
-  "neutro": 25.0572
+  "neutro": 45.1504
  },
  "ore": [
   {
@@ -59,22 +64,22 @@
    "neutro": 0
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
+   "gioia": 16,
+   "rabbia": 1,
    "tristezza": 0,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 2,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 9
   },
   {
-   "gioia": 0,
-   "rabbia": 0,
-   "tristezza": 0,
+   "gioia": 4,
+   "rabbia": 4,
+   "tristezza": 1,
    "paura": 0,
-   "sorpresa": 0,
+   "sorpresa": 3,
    "disgusto": 0,
-   "neutro": 0
+   "neutro": 18
   },
   {
    "gioia": 0,
@@ -249,48 +254,65 @@
   }
  ],
  "sfumature": {
-  "joy": 19,
-  "excitement": 29,
-  "neutral": 38,
-  "admiration": 6,
-  "realization": 3,
-  "approval": 4,
+  "joy": 24,
+  "excitement": 38,
+  "neutral": 75,
+  "admiration": 7,
+  "realization": 5,
+  "approval": 13,
   "caring": 4,
-  "curiosity": 5,
-  "gratitude": 6,
-  "optimism": 4,
-  "sadness": 2,
+  "curiosity": 7,
+  "gratitude": 10,
+  "optimism": 6,
+  "sadness": 3,
   "love": 4,
   "desire": 1,
-  "disapproval": 1,
-  "annoyance": 1
+  "disapproval": 4,
+  "annoyance": 3,
+  "confusion": 1
  },
  "parole": {
   "buon": {
-   "post": 19,
+   "post": 23,
    "emozioni": {
-    "gioia": 17,
-    "neutro": 2
+    "gioia": 19,
+    "neutro": 4
    }
   },
   "year": {
-   "post": 16,
+   "post": 21,
    "emozioni": {
-    "gioia": 14,
+    "gioia": 19,
     "neutro": 2
    }
   },
   "happy": {
-   "post": 14,
+   "post": 20,
    "emozioni": {
-    "gioia": 14
+    "gioia": 20
    }
   },
   "anno": {
-   "post": 14,
+   "post": 20,
    "emozioni": {
-    "gioia": 11,
-    "neutro": 3
+    "gioia": 13,
+    "neutro": 5,
+    "rabbia": 1,
+    "sorpresa": 1
+   }
+  },
+  "grazie": {
+   "post": 10,
+   "emozioni": {
+    "gioia": 10
+   }
+  },
+  "chip": {
+   "post": 8,
+   "emozioni": {
+    "neutro": 5,
+    "gioia": 2,
+    "sorpresa": 1
    }
   },
   "auguri": {
@@ -299,12 +321,6 @@
     "gioia": 3,
     "rabbia": 1,
     "neutro": 3
-   }
-  },
-  "grazie": {
-   "post": 7,
-   "emozioni": {
-    "gioia": 7
    }
   }
  }
